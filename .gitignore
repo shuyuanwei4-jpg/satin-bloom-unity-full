@@ -33,3 +33,4 @@
 key.properties
 *.p12
 __pycache__/
+!Tools/MobileChecks/MobileChecks.csproj

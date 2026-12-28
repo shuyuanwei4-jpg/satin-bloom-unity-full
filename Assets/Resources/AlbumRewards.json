@@ -716,7 +716,8 @@
       "who": 0,
       "id": "Rosa-Pick01",
       "bonus": [
-        "Rosa-Seaside"
+        "Rosa-Seaside",
+        "look0"
       ]
     },
     {
@@ -724,7 +725,8 @@
       "who": 1,
       "id": "Amara-Pick01",
       "bonus": [
-        "Amara-Halloween"
+        "Amara-Halloween",
+        "look1"
       ]
     },
     {
