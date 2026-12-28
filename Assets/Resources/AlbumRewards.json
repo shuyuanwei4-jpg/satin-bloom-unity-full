@@ -1,0 +1,2175 @@
+{
+  "full": true,
+  "levels": [
+    {
+      "level": 0,
+      "who": 0,
+      "id": "hero0",
+      "bonus": []
+    },
+    {
+      "level": 1,
+      "who": 1,
+      "id": "hero1",
+      "bonus": []
+    },
+    {
+      "level": 2,
+      "who": 2,
+      "id": "hero2",
+      "bonus": []
+    },
+    {
+      "level": 3,
+      "who": 3,
+      "id": "hero3",
+      "bonus": []
+    },
+    {
+      "level": 4,
+      "who": 4,
+      "id": "hero4",
+      "bonus": []
+    },
+    {
+      "level": 5,
+      "who": 5,
+      "id": "hero5",
+      "bonus": []
+    },
+    {
+      "level": 6,
+      "who": 6,
+      "id": "hero6",
+      "bonus": []
+    },
+    {
+      "level": 7,
+      "who": 7,
+      "id": "hero7",
+      "bonus": []
+    },
+    {
+      "level": 8,
+      "who": 8,
+      "id": "hero8",
+      "bonus": []
+    },
+    {
+      "level": 9,
+      "who": 9,
+      "id": "hero9",
+      "bonus": []
+    },
+    {
+      "level": 10,
+      "who": 10,
+      "id": "hero10",
+      "bonus": []
+    },
+    {
+      "level": 11,
+      "who": 11,
+      "id": "hero11",
+      "bonus": []
+    },
+    {
+      "level": 12,
+      "who": 12,
+      "id": "hero12",
+      "bonus": []
+    },
+    {
+      "level": 13,
+      "who": 13,
+      "id": "hero13",
+      "bonus": []
+    },
+    {
+      "level": 14,
+      "who": 14,
+      "id": "hero14",
+      "bonus": []
+    },
+    {
+      "level": 15,
+      "who": 15,
+      "id": "hero15",
+      "bonus": []
+    },
+    {
+      "level": 16,
+      "who": 16,
+      "id": "hero16",
+      "bonus": []
+    },
+    {
+      "level": 17,
+      "who": 17,
+      "id": "hero17",
+      "bonus": []
+    },
+    {
+      "level": 18,
+      "who": 18,
+      "id": "hero18",
+      "bonus": []
+    },
+    {
+      "level": 19,
+      "who": 19,
+      "id": "hero19",
+      "bonus": []
+    },
+    {
+      "level": 20,
+      "who": 20,
+      "id": "hero20",
+      "bonus": []
+    },
+    {
+      "level": 21,
+      "who": 21,
+      "id": "hero21",
+      "bonus": []
+    },
+    {
+      "level": 22,
+      "who": 22,
+      "id": "hero22",
+      "bonus": []
+    },
+    {
+      "level": 23,
+      "who": 23,
+      "id": "hero23",
+      "bonus": []
+    },
+    {
+      "level": 24,
+      "who": 0,
+      "id": "gala0",
+      "bonus": [
+        "Rosa-04",
+        "Rosa-Christmas"
+      ]
+    },
+    {
+      "level": 25,
+      "who": 1,
+      "id": "gala1",
+      "bonus": [
+        "Amara-02"
+      ]
+    },
+    {
+      "level": 26,
+      "who": 2,
+      "id": "lace2",
+      "bonus": [
+        "Yunlan-Halloween"
+      ]
+    },
+    {
+      "level": 27,
+      "who": 3,
+      "id": "lace3",
+      "bonus": [
+        "Luz-01",
+        "Luz-02"
+      ]
+    },
+    {
+      "level": 28,
+      "who": 4,
+      "id": "lace4",
+      "bonus": [
+        "Mio-Halloween"
+      ]
+    },
+    {
+      "level": 29,
+      "who": 5,
+      "id": "lace5",
+      "bonus": [
+        "Selene-03"
+      ]
+    },
+    {
+      "level": 30,
+      "who": 6,
+      "id": "lace6",
+      "bonus": [
+        "Eve-01"
+      ]
+    },
+    {
+      "level": 31,
+      "who": 24,
+      "id": "hero24",
+      "bonus": []
+    },
+    {
+      "level": 32,
+      "who": 8,
+      "id": "lace8",
+      "bonus": [
+        "Shanti-Christmas"
+      ]
+    },
+    {
+      "level": 33,
+      "who": 9,
+      "id": "lace9",
+      "bonus": [
+        "Milu-Pick09",
+        "Milu-01"
+      ]
+    },
+    {
+      "level": 34,
+      "who": 10,
+      "id": "lace10",
+      "bonus": [
+        "Nira-Nocturne"
+      ]
+    },
+    {
+      "level": 35,
+      "who": 11,
+      "id": "gala11",
+      "bonus": [
+        "Freya-Pick08",
+        "Freya-01"
+      ]
+    },
+    {
+      "level": 36,
+      "who": 12,
+      "id": "lace12",
+      "bonus": [
+        "Yasmin-Halloween"
+      ]
+    },
+    {
+      "level": 37,
+      "who": 13,
+      "id": "lace13",
+      "bonus": [
+        "Viola-Halloween"
+      ]
+    },
+    {
+      "level": 38,
+      "who": 14,
+      "id": "lace14",
+      "bonus": [
+        "Ember-Seaside"
+      ]
+    },
+    {
+      "level": 39,
+      "who": 25,
+      "id": "hero25",
+      "bonus": []
+    },
+    {
+      "level": 40,
+      "who": 16,
+      "id": "lace16",
+      "bonus": [
+        "Vesper-Seaside"
+      ]
+    },
+    {
+      "level": 41,
+      "who": 17,
+      "id": "lace17",
+      "bonus": [
+        "Ren-02"
+      ]
+    },
+    {
+      "level": 42,
+      "who": 18,
+      "id": "lace18",
+      "bonus": []
+    },
+    {
+      "level": 43,
+      "who": 19,
+      "id": "lace19",
+      "bonus": [
+        "Ruby-Pick11",
+        "Ruby-Pick12"
+      ]
+    },
+    {
+      "level": 44,
+      "who": 20,
+      "id": "lace20",
+      "bonus": [
+        "Zora-01"
+      ]
+    },
+    {
+      "level": 45,
+      "who": 21,
+      "id": "lace21",
+      "bonus": [
+        "Aurelia-Valentine"
+      ]
+    },
+    {
+      "level": 46,
+      "who": 22,
+      "id": "lace22",
+      "bonus": [
+        "Neve-Pick10",
+        "Neve-Pick11",
+        "Neve-Pick12"
+      ]
+    },
+    {
+      "level": 47,
+      "who": 26,
+      "id": "hero26",
+      "bonus": []
+    },
+    {
+      "level": 48,
+      "who": 0,
+      "id": "lace0",
+      "bonus": [
+        "Rosa-Halloween"
+      ]
+    },
+    {
+      "level": 49,
+      "who": 1,
+      "id": "lace1",
+      "bonus": [
+        "Amara-03"
+      ]
+    },
+    {
+      "level": 50,
+      "who": 2,
+      "id": "silk2",
+      "bonus": [
+        "Yunlan-Nocturne"
+      ]
+    },
+    {
+      "level": 51,
+      "who": 3,
+      "id": "silk3",
+      "bonus": [
+        "Luz-03"
+      ]
+    },
+    {
+      "level": 52,
+      "who": 4,
+      "id": "silk4",
+      "bonus": [
+        "Mio-Nocturne"
+      ]
+    },
+    {
+      "level": 53,
+      "who": 5,
+      "id": "silk5",
+      "bonus": [
+        "Selene-Christmas"
+      ]
+    },
+    {
+      "level": 54,
+      "who": 24,
+      "id": "lace24",
+      "bonus": [
+        "Lyra-Pick09",
+        "Lyra-Pick10"
+      ]
+    },
+    {
+      "level": 55,
+      "who": 7,
+      "id": "lace7",
+      "bonus": [
+        "Lila-Nocturne"
+      ]
+    },
+    {
+      "level": 56,
+      "who": 8,
+      "id": "silk8",
+      "bonus": [
+        "Shanti-Halloween"
+      ]
+    },
+    {
+      "level": 57,
+      "who": 9,
+      "id": "silk9",
+      "bonus": [
+        "Milu-02",
+        "Milu-03"
+      ]
+    },
+    {
+      "level": 58,
+      "who": 10,
+      "id": "silk10",
+      "bonus": [
+        "Nira-Seaside"
+      ]
+    },
+    {
+      "level": 59,
+      "who": 11,
+      "id": "lace11",
+      "bonus": [
+        "Freya-02"
+      ]
+    },
+    {
+      "level": 60,
+      "who": 12,
+      "id": "silk12",
+      "bonus": []
+    },
+    {
+      "level": 61,
+      "who": 13,
+      "id": "silk13",
+      "bonus": [
+        "Viola-Nocturne"
+      ]
+    },
+    {
+      "level": 62,
+      "who": 25,
+      "id": "lace25",
+      "bonus": [
+        "Calia-Pick09",
+        "Calia-Pick10"
+      ]
+    },
+    {
+      "level": 63,
+      "who": 15,
+      "id": "lace15",
+      "bonus": [
+        "Iris-Nocturne"
+      ]
+    },
+    {
+      "level": 64,
+      "who": 16,
+      "id": "silk16",
+      "bonus": []
+    },
+    {
+      "level": 65,
+      "who": 17,
+      "id": "silk17",
+      "bonus": [
+        "Ren-Christmas"
+      ]
+    },
+    {
+      "level": 66,
+      "who": 18,
+      "id": "silk18",
+      "bonus": []
+    },
+    {
+      "level": 67,
+      "who": 19,
+      "id": "silk19",
+      "bonus": [
+        "Ruby-Pick13"
+      ]
+    },
+    {
+      "level": 68,
+      "who": 20,
+      "id": "silk20",
+      "bonus": [
+        "Zora-02"
+      ]
+    },
+    {
+      "level": 69,
+      "who": 21,
+      "id": "silk21",
+      "bonus": []
+    },
+    {
+      "level": 70,
+      "who": 26,
+      "id": "lace26",
+      "bonus": [
+        "Ondine-Valentine"
+      ]
+    },
+    {
+      "level": 71,
+      "who": 23,
+      "id": "lace23",
+      "bonus": [
+        "Dahlia-Pick09",
+        "Dahlia-Pick10"
+      ]
+    },
+    {
+      "level": 72,
+      "who": 0,
+      "id": "silk0",
+      "bonus": [
+        "Rosa-Nocturne"
+      ]
+    },
+    {
+      "level": 73,
+      "who": 1,
+      "id": "silk1",
+      "bonus": [
+        "Amara-Christmas"
+      ]
+    },
+    {
+      "level": 74,
+      "who": 2,
+      "id": "Yunlan-Pick01",
+      "bonus": [
+        "Yunlan-Seaside"
+      ]
+    },
+    {
+      "level": 75,
+      "who": 3,
+      "id": "Luz-Pick01",
+      "bonus": [
+        "Luz-Christmas"
+      ]
+    },
+    {
+      "level": 76,
+      "who": 4,
+      "id": "Mio-Pick01",
+      "bonus": [
+        "Mio-Seaside"
+      ]
+    },
+    {
+      "level": 77,
+      "who": 24,
+      "id": "silk24",
+      "bonus": [
+        "Lyra-Pick11"
+      ]
+    },
+    {
+      "level": 78,
+      "who": 6,
+      "id": "silk6",
+      "bonus": [
+        "Eve-02"
+      ]
+    },
+    {
+      "level": 79,
+      "who": 7,
+      "id": "silk7",
+      "bonus": [
+        "Lila-Seaside"
+      ]
+    },
+    {
+      "level": 80,
+      "who": 8,
+      "id": "Shanti-Pick01",
+      "bonus": []
+    },
+    {
+      "level": 81,
+      "who": 9,
+      "id": "Milu-Pick01",
+      "bonus": [
+        "Milu-04",
+        "Milu-05"
+      ]
+    },
+    {
+      "level": 82,
+      "who": 10,
+      "id": "Nira-Pick01",
+      "bonus": []
+    },
+    {
+      "level": 83,
+      "who": 11,
+      "id": "silk11",
+      "bonus": [
+        "Freya-03"
+      ]
+    },
+    {
+      "level": 84,
+      "who": 12,
+      "id": "Yasmin-Pick01",
+      "bonus": [
+        "Yasmin-Nocturne"
+      ]
+    },
+    {
+      "level": 85,
+      "who": 25,
+      "id": "silk25",
+      "bonus": [
+        "Calia-Pick11",
+        "Calia-Pick12"
+      ]
+    },
+    {
+      "level": 86,
+      "who": 14,
+      "id": "silk14",
+      "bonus": [
+        "Ember-Valentine"
+      ]
+    },
+    {
+      "level": 87,
+      "who": 15,
+      "id": "silk15",
+      "bonus": []
+    },
+    {
+      "level": 88,
+      "who": 16,
+      "id": "Vesper-Pick01",
+      "bonus": [
+        "Vesper-Valentine"
+      ]
+    },
+    {
+      "level": 89,
+      "who": 17,
+      "id": "Ren-Pick01",
+      "bonus": [
+        "Ren-Halloween"
+      ]
+    },
+    {
+      "level": 90,
+      "who": 18,
+      "id": "Marina-Pick01",
+      "bonus": []
+    },
+    {
+      "level": 91,
+      "who": 19,
+      "id": "Ruby-Pick01",
+      "bonus": [
+        "Ruby-Pick14"
+      ]
+    },
+    {
+      "level": 92,
+      "who": 20,
+      "id": "Zora-Pick01",
+      "bonus": [
+        "Zora-03"
+      ]
+    },
+    {
+      "level": 93,
+      "who": 26,
+      "id": "silk26",
+      "bonus": []
+    },
+    {
+      "level": 94,
+      "who": 22,
+      "id": "silk22",
+      "bonus": [
+        "Neve-Pick13",
+        "Neve-Pick14",
+        "Neve-Pick15"
+      ]
+    },
+    {
+      "level": 95,
+      "who": 23,
+      "id": "silk23",
+      "bonus": [
+        "Dahlia-Pick11",
+        "Dahlia-Pick12"
+      ]
+    },
+    {
+      "level": 96,
+      "who": 0,
+      "id": "Rosa-Pick01",
+      "bonus": [
+        "Rosa-Seaside"
+      ]
+    },
+    {
+      "level": 97,
+      "who": 1,
+      "id": "Amara-Pick01",
+      "bonus": [
+        "Amara-Halloween"
+      ]
+    },
+    {
+      "level": 98,
+      "who": 2,
+      "id": "Yunlan-Pick02",
+      "bonus": [
+        "Yunlan-Valentine"
+      ]
+    },
+    {
+      "level": 99,
+      "who": 3,
+      "id": "Luz-Pick02",
+      "bonus": [
+        "Luz-Halloween"
+      ]
+    },
+    {
+      "level": 100,
+      "who": 24,
+      "id": "Lyra-Pick01",
+      "bonus": [
+        "Lyra-Pick12",
+        "Lyra-Pick13"
+      ]
+    },
+    {
+      "level": 101,
+      "who": 5,
+      "id": "Selene-Pick01",
+      "bonus": [
+        "Selene-Halloween"
+      ]
+    },
+    {
+      "level": 102,
+      "who": 6,
+      "id": "Eve-Pick01",
+      "bonus": [
+        "Eve-03"
+      ]
+    },
+    {
+      "level": 103,
+      "who": 7,
+      "id": "Lila-Pick01",
+      "bonus": [
+        "Lila-Valentine"
+      ]
+    },
+    {
+      "level": 104,
+      "who": 8,
+      "id": "Shanti-Pick02",
+      "bonus": [
+        "Shanti-Seaside"
+      ]
+    },
+    {
+      "level": 105,
+      "who": 9,
+      "id": "Milu-Pick02",
+      "bonus": [
+        "Milu-06",
+        "Milu-Christmas"
+      ]
+    },
+    {
+      "level": 106,
+      "who": 10,
+      "id": "Nira-Pick02",
+      "bonus": [
+        "Nira-Valentine"
+      ]
+    },
+    {
+      "level": 107,
+      "who": 11,
+      "id": "Freya-Pick01",
+      "bonus": [
+        "Freya-Christmas"
+      ]
+    },
+    {
+      "level": 108,
+      "who": 25,
+      "id": "Calia-Pick01",
+      "bonus": [
+        "Calia-Pick14",
+        "Calia-Pick15"
+      ]
+    },
+    {
+      "level": 109,
+      "who": 13,
+      "id": "Viola-Pick01",
+      "bonus": [
+        "Viola-Seaside"
+      ]
+    },
+    {
+      "level": 110,
+      "who": 14,
+      "id": "Ember-Pick01",
+      "bonus": []
+    },
+    {
+      "level": 111,
+      "who": 15,
+      "id": "Iris-Pick01",
+      "bonus": [
+        "Iris-Seaside"
+      ]
+    },
+    {
+      "level": 112,
+      "who": 16,
+      "id": "Vesper-Pick02",
+      "bonus": []
+    },
+    {
+      "level": 113,
+      "who": 17,
+      "id": "Ren-Pick02",
+      "bonus": [
+        "Ren-Nocturne"
+      ]
+    },
+    {
+      "level": 114,
+      "who": 18,
+      "id": "Marina-02",
+      "bonus": []
+    },
+    {
+      "level": 115,
+      "who": 19,
+      "id": "Ruby-Pick02",
+      "bonus": [
+        "Ruby-01",
+        "Ruby-02"
+      ]
+    },
+    {
+      "level": 116,
+      "who": 26,
+      "id": "Ondine-Pick01",
+      "bonus": []
+    },
+    {
+      "level": 117,
+      "who": 21,
+      "id": "Aurelia-Pick01",
+      "bonus": []
+    },
+    {
+      "level": 118,
+      "who": 22,
+      "id": "Neve-Pick01",
+      "bonus": [
+        "Neve-Pick16",
+        "Neve-Pick17",
+        "Neve-Pick18"
+      ]
+    },
+    {
+      "level": 119,
+      "who": 23,
+      "id": "Dahlia-Pick01",
+      "bonus": [
+        "Dahlia-01"
+      ]
+    },
+    {
+      "level": 120,
+      "who": 0,
+      "id": "Rosa-Pick02",
+      "bonus": [
+        "Rosa-Valentine"
+      ]
+    },
+    {
+      "level": 121,
+      "who": 1,
+      "id": "Amara-Pick02",
+      "bonus": [
+        "Amara-Seaside"
+      ]
+    },
+    {
+      "level": 122,
+      "who": 2,
+      "id": "Yunlan-Pick03",
+      "bonus": []
+    },
+    {
+      "level": 123,
+      "who": 24,
+      "id": "Lyra-Pick02",
+      "bonus": [
+        "Lyra-01"
+      ]
+    },
+    {
+      "level": 124,
+      "who": 4,
+      "id": "Mio-Pick02",
+      "bonus": []
+    },
+    {
+      "level": 125,
+      "who": 5,
+      "id": "Selene-Pick02",
+      "bonus": [
+        "Selene-Nocturne"
+      ]
+    },
+    {
+      "level": 126,
+      "who": 6,
+      "id": "Eve-Pick02",
+      "bonus": [
+        "Eve-Christmas"
+      ]
+    },
+    {
+      "level": 127,
+      "who": 7,
+      "id": "Lila-Pick02",
+      "bonus": [
+        "Lila-02-before"
+      ]
+    },
+    {
+      "level": 128,
+      "who": 8,
+      "id": "Shanti-Pick03",
+      "bonus": []
+    },
+    {
+      "level": 129,
+      "who": 9,
+      "id": "Milu-Pick03",
+      "bonus": [
+        "Milu-Duet",
+        "Milu-Gown"
+      ]
+    },
+    {
+      "level": 130,
+      "who": 10,
+      "id": "Nira-Pick03",
+      "bonus": []
+    },
+    {
+      "level": 131,
+      "who": 25,
+      "id": "Calia-Pick02",
+      "bonus": [
+        "Calia-Pick16"
+      ]
+    },
+    {
+      "level": 132,
+      "who": 12,
+      "id": "Yasmin-Pick02",
+      "bonus": []
+    },
+    {
+      "level": 133,
+      "who": 13,
+      "id": "Viola-Pick02",
+      "bonus": [
+        "Viola-Valentine"
+      ]
+    },
+    {
+      "level": 134,
+      "who": 14,
+      "id": "Ember-01",
+      "bonus": [
+        "Ember-02-before"
+      ]
+    },
+    {
+      "level": 135,
+      "who": 15,
+      "id": "Iris-Pick02",
+      "bonus": []
+    },
+    {
+      "level": 136,
+      "who": 16,
+      "id": "Vesper-Pick03",
+      "bonus": [
+        "Vesper-01-before"
+      ]
+    },
+    {
+      "level": 137,
+      "who": 17,
+      "id": "Ren-Pick03",
+      "bonus": [
+        "Ren-Seaside"
+      ]
+    },
+    {
+      "level": 138,
+      "who": 18,
+      "id": "Marina-03",
+      "bonus": []
+    },
+    {
+      "level": 139,
+      "who": 26,
+      "id": "Ondine-Pick02",
+      "bonus": []
+    },
+    {
+      "level": 140,
+      "who": 20,
+      "id": "Zora-Pick02",
+      "bonus": [
+        "Zora-Christmas"
+      ]
+    },
+    {
+      "level": 141,
+      "who": 21,
+      "id": "Aurelia-Pick02",
+      "bonus": []
+    },
+    {
+      "level": 142,
+      "who": 22,
+      "id": "Neve-Pick02",
+      "bonus": [
+        "Neve-Pick19",
+        "Neve-Pick20",
+        "Neve-Pick21"
+      ]
+    },
+    {
+      "level": 143,
+      "who": 23,
+      "id": "Dahlia-Pick02",
+      "bonus": [
+        "Dahlia-02",
+        "Dahlia-03"
+      ]
+    },
+    {
+      "level": 144,
+      "who": 0,
+      "id": "Rosa-Pick03",
+      "bonus": [
+        "Rosa-gala"
+      ]
+    },
+    {
+      "level": 145,
+      "who": 1,
+      "id": "Amara-Pick03",
+      "bonus": [
+        "Amara-Valentine"
+      ]
+    },
+    {
+      "level": 146,
+      "who": 24,
+      "id": "Lyra-Pick03",
+      "bonus": [
+        "Lyra-02"
+      ]
+    },
+    {
+      "level": 147,
+      "who": 3,
+      "id": "Luz-Pick03",
+      "bonus": [
+        "Luz-Nocturne"
+      ]
+    },
+    {
+      "level": 148,
+      "who": 4,
+      "id": "Mio-Pick03",
+      "bonus": [
+        "Mio-Valentine"
+      ]
+    },
+    {
+      "level": 149,
+      "who": 5,
+      "id": "Selene-Pick03",
+      "bonus": [
+        "Selene-Seaside"
+      ]
+    },
+    {
+      "level": 150,
+      "who": 6,
+      "id": "Eve-Pick04",
+      "bonus": [
+        "Eve-Halloween"
+      ]
+    },
+    {
+      "level": 151,
+      "who": 7,
+      "id": "Lila-01",
+      "bonus": []
+    },
+    {
+      "level": 152,
+      "who": 8,
+      "id": "Shanti-Pick04",
+      "bonus": [
+        "Shanti-Valentine"
+      ]
+    },
+    {
+      "level": 153,
+      "who": 9,
+      "id": "Milu-Pick04",
+      "bonus": [
+        "Milu-Halloween",
+        "Milu-Nocturne"
+      ]
+    },
+    {
+      "level": 154,
+      "who": 25,
+      "id": "Calia-Pick03",
+      "bonus": [
+        "Calia-01",
+        "Calia-02"
+      ]
+    },
+    {
+      "level": 155,
+      "who": 11,
+      "id": "Freya-Pick02",
+      "bonus": [
+        "Freya-Halloween"
+      ]
+    },
+    {
+      "level": 156,
+      "who": 12,
+      "id": "Yasmin-Pick03",
+      "bonus": [
+        "Yasmin-Seaside"
+      ]
+    },
+    {
+      "level": 157,
+      "who": 13,
+      "id": "Viola-Pick03",
+      "bonus": [
+        "Viola-01-before"
+      ]
+    },
+    {
+      "level": 158,
+      "who": 14,
+      "id": "Ember-02",
+      "bonus": []
+    },
+    {
+      "level": 159,
+      "who": 15,
+      "id": "Iris-Pick03",
+      "bonus": [
+        "Iris-Valentine"
+      ]
+    },
+    {
+      "level": 160,
+      "who": 16,
+      "id": "Vesper-Pick04",
+      "bonus": []
+    },
+    {
+      "level": 161,
+      "who": 17,
+      "id": "Ren-Pick04",
+      "bonus": [
+        "Ren-Valentine"
+      ]
+    },
+    {
+      "level": 162,
+      "who": 26,
+      "id": "Ondine-Pick03",
+      "bonus": []
+    },
+    {
+      "level": 163,
+      "who": 19,
+      "id": "Ruby-Pick03",
+      "bonus": [
+        "Ruby-03"
+      ]
+    },
+    {
+      "level": 164,
+      "who": 20,
+      "id": "Zora-Pick03",
+      "bonus": []
+    },
+    {
+      "level": 165,
+      "who": 21,
+      "id": "Aurelia-03",
+      "bonus": [
+        "Aurelia-03-before"
+      ]
+    },
+    {
+      "level": 166,
+      "who": 22,
+      "id": "Neve-Pick03",
+      "bonus": [
+        "Neve-Pick22",
+        "Neve-Pick23",
+        "Neve-Pick24"
+      ]
+    },
+    {
+      "level": 167,
+      "who": 23,
+      "id": "Dahlia-Pick04",
+      "bonus": [
+        "Dahlia-Christmas"
+      ]
+    },
+    {
+      "level": 168,
+      "who": 0,
+      "id": "Rosa-Pick04",
+      "bonus": [
+        "Rosa-hero"
+      ]
+    },
+    {
+      "level": 169,
+      "who": 24,
+      "id": "Lyra-Pick04",
+      "bonus": [
+        "Lyra-03",
+        "Lyra-Christmas"
+      ]
+    },
+    {
+      "level": 170,
+      "who": 2,
+      "id": "Yunlan-Pick04",
+      "bonus": [
+        "Yunlan-01-before"
+      ]
+    },
+    {
+      "level": 171,
+      "who": 3,
+      "id": "Luz-Pick04",
+      "bonus": [
+        "Luz-Seaside",
+        "Luz-Valentine"
+      ]
+    },
+    {
+      "level": 172,
+      "who": 4,
+      "id": "Mio-Pick04",
+      "bonus": [
+        "Mio-03-before"
+      ]
+    },
+    {
+      "level": 173,
+      "who": 5,
+      "id": "Selene-Pick04",
+      "bonus": [
+        "Selene-Valentine"
+      ]
+    },
+    {
+      "level": 174,
+      "who": 6,
+      "id": "Eve-Pick05",
+      "bonus": [
+        "Eve-Nocturne"
+      ]
+    },
+    {
+      "level": 175,
+      "who": 7,
+      "id": "Lila-02",
+      "bonus": [
+        "Lila-hero"
+      ]
+    },
+    {
+      "level": 176,
+      "who": 8,
+      "id": "Shanti-Pick05",
+      "bonus": [
+        "Shanti-hero"
+      ]
+    },
+    {
+      "level": 177,
+      "who": 25,
+      "id": "Calia-Pick04",
+      "bonus": [
+        "Calia-03",
+        "Calia-Christmas"
+      ]
+    },
+    {
+      "level": 178,
+      "who": 10,
+      "id": "Nira-Pick04",
+      "bonus": [
+        "Nira-03-before"
+      ]
+    },
+    {
+      "level": 179,
+      "who": 11,
+      "id": "Freya-Pick03",
+      "bonus": [
+        "Freya-Nocturne",
+        "Freya-Seaside"
+      ]
+    },
+    {
+      "level": 180,
+      "who": 12,
+      "id": "Yasmin-Pick04",
+      "bonus": []
+    },
+    {
+      "level": 181,
+      "who": 13,
+      "id": "Viola-Pick04",
+      "bonus": [
+        "Viola-hero"
+      ]
+    },
+    {
+      "level": 182,
+      "who": 14,
+      "id": "Ember-03",
+      "bonus": [
+        "Ember-hero"
+      ]
+    },
+    {
+      "level": 183,
+      "who": 15,
+      "id": "Iris-Pick04",
+      "bonus": []
+    },
+    {
+      "level": 184,
+      "who": 16,
+      "id": "Vesper-03",
+      "bonus": [
+        "Vesper-02-before"
+      ]
+    },
+    {
+      "level": 185,
+      "who": 26,
+      "id": "Ondine-Pick04",
+      "bonus": []
+    },
+    {
+      "level": 186,
+      "who": 18,
+      "id": "Marina-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 187,
+      "who": 19,
+      "id": "Ruby-Pick05",
+      "bonus": [
+        "Ruby-Christmas"
+      ]
+    },
+    {
+      "level": 188,
+      "who": 20,
+      "id": "Zora-Pick04",
+      "bonus": [
+        "Zora-Halloween"
+      ]
+    },
+    {
+      "level": 189,
+      "who": 21,
+      "id": "Aurelia-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 190,
+      "who": 22,
+      "id": "Neve-Pick04",
+      "bonus": [
+        "Neve-Pick25",
+        "Neve-Pick26",
+        "Neve-01"
+      ]
+    },
+    {
+      "level": 191,
+      "who": 23,
+      "id": "Dahlia-Pick05",
+      "bonus": [
+        "Dahlia-Halloween",
+        "Dahlia-Nocturne"
+      ]
+    },
+    {
+      "level": 192,
+      "who": 24,
+      "id": "Lyra-Pick05",
+      "bonus": [
+        "Lyra-Nocturne"
+      ]
+    },
+    {
+      "level": 193,
+      "who": 1,
+      "id": "Amara-Pick04",
+      "bonus": [
+        "Amara-hero"
+      ]
+    },
+    {
+      "level": 194,
+      "who": 2,
+      "id": "Yunlan-Pick05",
+      "bonus": [
+        "Yunlan-hero"
+      ]
+    },
+    {
+      "level": 195,
+      "who": 3,
+      "id": "Luz-Pick05",
+      "bonus": [
+        "Luz-03-before"
+      ]
+    },
+    {
+      "level": 196,
+      "who": 4,
+      "id": "Mio-Pick05",
+      "bonus": []
+    },
+    {
+      "level": 197,
+      "who": 5,
+      "id": "Selene-Pick05",
+      "bonus": [
+        "Selene-hero"
+      ]
+    },
+    {
+      "level": 198,
+      "who": 6,
+      "id": "Eve-Pick06",
+      "bonus": [
+        "Eve-Seaside"
+      ]
+    },
+    {
+      "level": 199,
+      "who": 7,
+      "id": "Lila-03",
+      "bonus": [
+        "Lila-lace"
+      ]
+    },
+    {
+      "level": 200,
+      "who": 25,
+      "id": "Calia-Pick05",
+      "bonus": [
+        "Calia-Halloween"
+      ]
+    },
+    {
+      "level": 201,
+      "who": 9,
+      "id": "Milu-Pick05",
+      "bonus": [
+        "Milu-Present",
+        "Milu-Seaside"
+      ]
+    },
+    {
+      "level": 202,
+      "who": 10,
+      "id": "Nira-01",
+      "bonus": [
+        "Nira-hero"
+      ]
+    },
+    {
+      "level": 203,
+      "who": 11,
+      "id": "Freya-Pick04",
+      "bonus": [
+        "Freya-Valentine"
+      ]
+    },
+    {
+      "level": 204,
+      "who": 12,
+      "id": "Yasmin-01",
+      "bonus": [
+        "Yasmin-Valentine"
+      ]
+    },
+    {
+      "level": 205,
+      "who": 13,
+      "id": "Viola-02",
+      "bonus": [
+        "Viola-lace"
+      ]
+    },
+    {
+      "level": 206,
+      "who": 14,
+      "id": "Ember-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 207,
+      "who": 15,
+      "id": "Iris-01",
+      "bonus": [
+        "Iris-03-before"
+      ]
+    },
+    {
+      "level": 208,
+      "who": 26,
+      "id": "Ondine-01",
+      "bonus": []
+    },
+    {
+      "level": 209,
+      "who": 17,
+      "id": "Ren-Pick05",
+      "bonus": [
+        "Ren-03-before"
+      ]
+    },
+    {
+      "level": 210,
+      "who": 18,
+      "id": "Marina-Halloween",
+      "bonus": []
+    },
+    {
+      "level": 211,
+      "who": 19,
+      "id": "Ruby-Pick06",
+      "bonus": [
+        "Ruby-Nocturne",
+        "Ruby-Seaside"
+      ]
+    },
+    {
+      "level": 212,
+      "who": 20,
+      "id": "Zora-Pick05",
+      "bonus": [
+        "Zora-Nocturne"
+      ]
+    },
+    {
+      "level": 213,
+      "who": 21,
+      "id": "Aurelia-Halloween",
+      "bonus": []
+    },
+    {
+      "level": 214,
+      "who": 22,
+      "id": "Neve-Pick05",
+      "bonus": [
+        "Neve-02",
+        "Neve-04",
+        "Neve-05"
+      ]
+    },
+    {
+      "level": 215,
+      "who": 23,
+      "id": "Dahlia-Pick06",
+      "bonus": [
+        "Dahlia-Seaside"
+      ]
+    },
+    {
+      "level": 216,
+      "who": 0,
+      "id": "Rosa-01",
+      "bonus": [
+        "Rosa-lace"
+      ]
+    },
+    {
+      "level": 217,
+      "who": 1,
+      "id": "Amara-Pick05",
+      "bonus": [
+        "Amara-lace"
+      ]
+    },
+    {
+      "level": 218,
+      "who": 2,
+      "id": "Yunlan-02",
+      "bonus": [
+        "Yunlan-lace"
+      ]
+    },
+    {
+      "level": 219,
+      "who": 3,
+      "id": "Luz-Pick06",
+      "bonus": [
+        "Luz-hero"
+      ]
+    },
+    {
+      "level": 220,
+      "who": 4,
+      "id": "Mio-01",
+      "bonus": [
+        "Mio-hero"
+      ]
+    },
+    {
+      "level": 221,
+      "who": 5,
+      "id": "Selene-01",
+      "bonus": [
+        "Selene-silk"
+      ]
+    },
+    {
+      "level": 222,
+      "who": 6,
+      "id": "Eve-Pick07",
+      "bonus": [
+        "Eve-Valentine"
+      ]
+    },
+    {
+      "level": 223,
+      "who": 24,
+      "id": "Lyra-Pick06",
+      "bonus": [
+        "Lyra-Seaside",
+        "Lyra-Valentine"
+      ]
+    },
+    {
+      "level": 224,
+      "who": 8,
+      "id": "Shanti-01",
+      "bonus": []
+    },
+    {
+      "level": 225,
+      "who": 9,
+      "id": "Milu-Pick06",
+      "bonus": [
+        "Milu-Splash",
+        "Milu-Valentine"
+      ]
+    },
+    {
+      "level": 226,
+      "who": 10,
+      "id": "Nira-02",
+      "bonus": []
+    },
+    {
+      "level": 227,
+      "who": 11,
+      "id": "Freya-Pick05",
+      "bonus": [
+        "Freya-gala"
+      ]
+    },
+    {
+      "level": 228,
+      "who": 12,
+      "id": "Yasmin-02",
+      "bonus": []
+    },
+    {
+      "level": 229,
+      "who": 13,
+      "id": "Viola-03",
+      "bonus": [
+        "Viola-silk"
+      ]
+    },
+    {
+      "level": 230,
+      "who": 14,
+      "id": "Ember-Halloween",
+      "bonus": [
+        "Ember-silk"
+      ]
+    },
+    {
+      "level": 231,
+      "who": 25,
+      "id": "Calia-Pick06",
+      "bonus": [
+        "Calia-Nocturne",
+        "Calia-Seaside"
+      ]
+    },
+    {
+      "level": 232,
+      "who": 16,
+      "id": "Vesper-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 233,
+      "who": 17,
+      "id": "Ren-Pick06",
+      "bonus": [
+        "Ren-hero"
+      ]
+    },
+    {
+      "level": 234,
+      "who": 18,
+      "id": "Marina-Nocturne",
+      "bonus": []
+    },
+    {
+      "level": 235,
+      "who": 19,
+      "id": "Ruby-Pick08",
+      "bonus": [
+        "Ruby-Valentine"
+      ]
+    },
+    {
+      "level": 236,
+      "who": 20,
+      "id": "Zora-Pick06",
+      "bonus": [
+        "Zora-Seaside"
+      ]
+    },
+    {
+      "level": 237,
+      "who": 21,
+      "id": "Aurelia-Nocturne",
+      "bonus": []
+    },
+    {
+      "level": 238,
+      "who": 22,
+      "id": "Neve-Pick06",
+      "bonus": [
+        "Neve-06",
+        "Neve-Valentine",
+        "Neve-hero"
+      ]
+    },
+    {
+      "level": 239,
+      "who": 26,
+      "id": "Ondine-02",
+      "bonus": []
+    },
+    {
+      "level": 240,
+      "who": 0,
+      "id": "Rosa-02",
+      "bonus": [
+        "Rosa-look"
+      ]
+    },
+    {
+      "level": 241,
+      "who": 1,
+      "id": "Amara-Pick06",
+      "bonus": [
+        "Amara-look"
+      ]
+    },
+    {
+      "level": 242,
+      "who": 2,
+      "id": "Yunlan-03",
+      "bonus": [
+        "Yunlan-silk"
+      ]
+    },
+    {
+      "level": 243,
+      "who": 3,
+      "id": "Luz-Pick07",
+      "bonus": [
+        "Luz-lace"
+      ]
+    },
+    {
+      "level": 244,
+      "who": 4,
+      "id": "Mio-02",
+      "bonus": [
+        "Mio-silk"
+      ]
+    },
+    {
+      "level": 245,
+      "who": 5,
+      "id": "Selene-02",
+      "bonus": []
+    },
+    {
+      "level": 246,
+      "who": 24,
+      "id": "Lyra-Pick07",
+      "bonus": [
+        "Lyra-hero"
+      ]
+    },
+    {
+      "level": 247,
+      "who": 7,
+      "id": "Lila-Christmas",
+      "bonus": [
+        "Lila-silk"
+      ]
+    },
+    {
+      "level": 248,
+      "who": 8,
+      "id": "Shanti-02",
+      "bonus": [
+        "Shanti-silk"
+      ]
+    },
+    {
+      "level": 249,
+      "who": 9,
+      "id": "Milu-Pick07",
+      "bonus": [
+        "Milu-hero",
+        "Milu-lace"
+      ]
+    },
+    {
+      "level": 250,
+      "who": 10,
+      "id": "Nira-03",
+      "bonus": [
+        "Nira-silk"
+      ]
+    },
+    {
+      "level": 251,
+      "who": 11,
+      "id": "Freya-Pick06",
+      "bonus": [
+        "Freya-hero"
+      ]
+    },
+    {
+      "level": 252,
+      "who": 12,
+      "id": "Yasmin-03",
+      "bonus": [
+        "Yasmin-silk"
+      ]
+    },
+    {
+      "level": 253,
+      "who": 13,
+      "id": "Viola-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 254,
+      "who": 25,
+      "id": "Calia-Pick07",
+      "bonus": [
+        "Calia-Valentine",
+        "Calia-hero"
+      ]
+    },
+    {
+      "level": 255,
+      "who": 15,
+      "id": "Iris-02",
+      "bonus": []
+    },
+    {
+      "level": 256,
+      "who": 16,
+      "id": "Vesper-Halloween",
+      "bonus": [
+        "Vesper-silk"
+      ]
+    },
+    {
+      "level": 257,
+      "who": 17,
+      "id": "Ren-Pick07",
+      "bonus": [
+        "Ren-silk"
+      ]
+    },
+    {
+      "level": 258,
+      "who": 18,
+      "id": "Marina-01-before",
+      "bonus": []
+    },
+    {
+      "level": 259,
+      "who": 19,
+      "id": "Ruby-Pick09",
+      "bonus": [
+        "Ruby-hero"
+      ]
+    },
+    {
+      "level": 260,
+      "who": 20,
+      "id": "Zora-Pick07",
+      "bonus": [
+        "Zora-hero"
+      ]
+    },
+    {
+      "level": 261,
+      "who": 21,
+      "id": "Aurelia-Seaside",
+      "bonus": []
+    },
+    {
+      "level": 262,
+      "who": 26,
+      "id": "Ondine-03",
+      "bonus": []
+    },
+    {
+      "level": 263,
+      "who": 23,
+      "id": "Dahlia-Pick07",
+      "bonus": [
+        "Dahlia-Valentine",
+        "Dahlia-hero"
+      ]
+    },
+    {
+      "level": 264,
+      "who": 0,
+      "id": "Rosa-03",
+      "bonus": [
+        "Rosa-silk"
+      ]
+    },
+    {
+      "level": 265,
+      "who": 1,
+      "id": "Amara-01",
+      "bonus": [
+        "Amara-silk"
+      ]
+    },
+    {
+      "level": 266,
+      "who": 2,
+      "id": "Yunlan-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 267,
+      "who": 3,
+      "id": "Luz-Pick08",
+      "bonus": [
+        "Luz-silk"
+      ]
+    },
+    {
+      "level": 268,
+      "who": 4,
+      "id": "Mio-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 269,
+      "who": 24,
+      "id": "Lyra-Pick08",
+      "bonus": [
+        "Lyra-silk"
+      ]
+    },
+    {
+      "level": 270,
+      "who": 6,
+      "id": "Eve-Pick08",
+      "bonus": [
+        "Eve-hero"
+      ]
+    },
+    {
+      "level": 271,
+      "who": 7,
+      "id": "Lila-Halloween",
+      "bonus": []
+    },
+    {
+      "level": 272,
+      "who": 8,
+      "id": "Shanti-03",
+      "bonus": []
+    },
+    {
+      "level": 273,
+      "who": 9,
+      "id": "Milu-Pick08",
+      "bonus": [
+        "Milu-silk"
+      ]
+    },
+    {
+      "level": 274,
+      "who": 10,
+      "id": "Nira-Halloween",
+      "bonus": []
+    },
+    {
+      "level": 275,
+      "who": 11,
+      "id": "Freya-Pick07",
+      "bonus": [
+        "Freya-silk"
+      ]
+    },
+    {
+      "level": 276,
+      "who": 12,
+      "id": "Yasmin-Christmas",
+      "bonus": []
+    },
+    {
+      "level": 277,
+      "who": 25,
+      "id": "Calia-Pick08",
+      "bonus": [
+        "Calia-silk"
+      ]
+    },
+    {
+      "level": 278,
+      "who": 14,
+      "id": "Ember-Nocturne",
+      "bonus": []
+    },
+    {
+      "level": 279,
+      "who": 15,
+      "id": "Iris-Halloween",
+      "bonus": []
+    },
+    {
+      "level": 280,
+      "who": 16,
+      "id": "Vesper-Nocturne",
+      "bonus": []
+    },
+    {
+      "level": 281,
+      "who": 17,
+      "id": "Ren-01",
+      "bonus": []
+    },
+    {
+      "level": 282,
+      "who": 18,
+      "id": "Neve-Pick08",
+      "bonus": []
+    },
+    {
+      "level": 283,
+      "who": 19,
+      "id": "Ruby-Pick10",
+      "bonus": [
+        "Ruby-silk"
+      ]
+    },
+    {
+      "level": 284,
+      "who": 20,
+      "id": "Zora-Pick08",
+      "bonus": []
+    },
+    {
+      "level": 285,
+      "who": 26,
+      "id": "Ondine-Halloween",
+      "bonus": []
+    },
+    {
+      "level": 286,
+      "who": 22,
+      "id": "Neve-Pick07",
+      "bonus": [
+        "Neve-lace",
+        "Neve-silk"
+      ]
+    },
+    {
+      "level": 287,
+      "who": 23,
+      "id": "Dahlia-Pick08",
+      "bonus": [
+        "Dahlia-lace"
+      ]
+    }
+  ]
+}
