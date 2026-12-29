@@ -7,7 +7,9 @@
       "sha256": "ea4752004efbd7532e3e6a0fa19d4bef5569d39a6d385b9ec9fd7f6e6e261899",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [539,250,526,407]
     },
     {
       "id": "Rosa-lace",
@@ -16,7 +18,9 @@
       "sha256": "f23f0b1db875127a66350e967d68e3ce1ab317022d3bfa766e904a83b13cd564",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [552,250,526,414]
     },
     {
       "id": "Rosa-silk",
@@ -25,7 +29,9 @@
       "sha256": "4064491823534c045d1dc8e1e78a87dc46b8b8c9fad407a6d3106d807efe8305",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [487,314,487,521]
     },
     {
       "id": "Rosa-gala",
@@ -34,7 +40,9 @@
       "sha256": "15b6920b3a43f75a9c98bc9ba45509f6a09efd964bdb56609b86d58b72f19cef",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [565,264,500,421]
     },
     {
       "id": "Rosa-look",
@@ -43,7 +51,9 @@
       "sha256": "b22186674c12100db639640a9aee6e4d8501de0fb5b44ad4733f6a0c6b6f712e",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [539,250,526,400]
     },
     {
       "id": "Rosa-01",
@@ -52,7 +62,9 @@
       "sha256": "9019a3220db97f97aff2561660454ed72755db737e823ab0eeb18007979bb347",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [511,464,489,621]
     },
     {
       "id": "Rosa-02",
@@ -61,7 +73,9 @@
       "sha256": "0f1a8996c1e9ddcf740aaeccacf057a7f708b70d9385a4eb94585e1ac60e34fd",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [554,329,404,507]
     },
     {
       "id": "Rosa-03",
@@ -70,7 +84,9 @@
       "sha256": "e36239f45e35d370ee57d625f4c6ab09e55e75939fb1fb4fdf6636691c3b09d6",
       "width": 2368,
       "height": 1776,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [480,420,500,700]
     },
     {
       "id": "Rosa-04",
@@ -79,7 +95,9 @@
       "sha256": "fb49f68fcca0576e233490a1a7ed67644c2cde729ff5f969fe42554fffcdbd7d",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [400,540,610,487]
     },
     {
       "id": "Rosa-Christmas",
@@ -88,7 +106,9 @@
       "sha256": "a477f73ef1b6bc73209cf2b5be1caf439037442693ffd050865457ad40a1851c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,450,590]
     },
     {
       "id": "Rosa-Valentine",
@@ -97,7 +117,9 @@
       "sha256": "365354e4401a25f3bd3ffe7d0c6c294f7f2cdec67e22ffc59d65707e9725054f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [596,257,532,400]
     },
     {
       "id": "Rosa-Halloween",
@@ -106,7 +128,9 @@
       "sha256": "1cb5da06f33004397ebcc58571d68a69022483d94f2e966f7de9aecde939ec3c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,550,680]
     },
     {
       "id": "Amara-hero",
@@ -115,7 +139,9 @@
       "sha256": "573ce0c32ed85f8797dd14b39bffc0321267c3a8658dd7b84b1c7d22ea1789c1",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [591,257,552,421]
     },
     {
       "id": "Amara-lace",
@@ -124,7 +150,9 @@
       "sha256": "32703ec1039e7fd8440eabe2a4787e71634576a462ae72f95dbd1256ac61ffb6",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [591,257,552,421]
     },
     {
       "id": "Amara-silk",
@@ -133,7 +161,9 @@
       "sha256": "c3ef5a6c3cede25511b0e983899988d99c5a45c87d4dd86a37a3a6a6698644c1",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [604,250,604,450]
     },
     {
       "id": "Amara-look",
@@ -142,7 +172,9 @@
       "sha256": "a35875922705017e4db3cbc86daabe87b654b98ce9ec5cd540f3b667ad761229",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [591,257,552,421]
     },
     {
       "id": "Amara-01",
@@ -151,7 +183,9 @@
       "sha256": "b36e2c6ceccd8de97c7e591eb1bf27dd5eb89f05d2ce3c1aa3c2505d6fce4553",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [521,257,457,450]
     },
     {
       "id": "Amara-02",
@@ -160,7 +194,9 @@
       "sha256": "852f5eb1bb9a60ff2ff08382617413c8fa8ca98f5ef38d0ae63c04ca6e25f4eb",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [360,487,420,727]
     },
     {
       "id": "Amara-03",
@@ -169,7 +205,9 @@
       "sha256": "f751ab86fed7cd38f4c85cec425cfd1ff7468c933818126b37aa9555c7813640",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,440,695]
     },
     {
       "id": "Amara-Christmas",
@@ -178,7 +216,9 @@
       "sha256": "6b067449a1cb3591470f80f4cb7db78de4eb484a15abfcdf0cc56e54c702844b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [350,271,489,486]
     },
     {
       "id": "Amara-Valentine",
@@ -187,7 +227,9 @@
       "sha256": "6e2064a11503742b166683998b104d0b4d3bc35fee2c2926739d08f2334bcecf",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [350,433,450,687]
     },
     {
       "id": "Amara-Halloween",
@@ -196,7 +238,9 @@
       "sha256": "c5fbbd820bcda26291f1b90a758ebe07c2c8b46e64e024f19118491ad64bf785",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [446,307,489,471]
     },
     {
       "id": "Yunlan-hero",
@@ -205,7 +249,9 @@
       "sha256": "4a0bfc13b1da7ef8c576e6d91a3aff461ebf890ad4a0023213b2c7f60ed40365",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [643,286,500,464]
     },
     {
       "id": "Yunlan-lace",
@@ -214,7 +260,9 @@
       "sha256": "017f6f10f979f8c0dce208d1716dd06a3866b987318d081a38d024fef2acdac5",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [591,264,500,450]
     },
     {
       "id": "Yunlan-silk",
@@ -223,7 +271,9 @@
       "sha256": "dbfadff0b74dbc2178f52f289f968a3a7bfa533a9e0c3950011c71a3b62d408d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [500,321,461,500]
     },
     {
       "id": "Yunlan-01-before",
@@ -232,7 +282,9 @@
       "sha256": "b23cfe11905beadf79797a58a4f6c9da94368d50df00729fa418e32a16097845",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [560,448,450,665]
     },
     {
       "id": "Yunlan-02",
@@ -241,7 +293,9 @@
       "sha256": "96d2c24821c4f62f0e60ef59ecd659b01e71589e50c38bfaf5c5b1e44613d3b7",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [468,286,393,493]
     },
     {
       "id": "Yunlan-03",
@@ -250,7 +304,9 @@
       "sha256": "0b127a445a2363b6fa9e5d4aeb0411c9e069f652b0ce916b1cd53d89eda9b2b4",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,580,607]
     },
     {
       "id": "Yunlan-Christmas",
@@ -259,7 +315,9 @@
       "sha256": "4bbcf302fa8121c94b09d9b912f25221dade155093dfb94495210290ef1b8606",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [500,335,480,515]
     },
     {
       "id": "Yunlan-Valentine",
@@ -268,7 +326,9 @@
       "sha256": "9a49dc8d1995a9b676d5d32dfdb66060a2b7ef87229ccecad5f01bcb60f04f03",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [639,307,479,471]
     },
     {
       "id": "Yunlan-Halloween",
@@ -277,7 +337,9 @@
       "sha256": "718c31ccaff8ef072d17594ee1fe661477b3d68a8ee5396c4afbf309ec3e84c9",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [382,293,489,464]
     },
     {
       "id": "Luz-hero",
@@ -286,7 +348,9 @@
       "sha256": "e8f74d85ecee694e9dd48b9346dd484e4bda86f453c13b6a9d2f14a603b1a940",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [539,271,487,421]
     },
     {
       "id": "Luz-lace",
@@ -295,7 +359,9 @@
       "sha256": "eeb99d45ceec84d4d41c035623b3ecf09af382d462b6371a2b891f4e0c3d5041",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [500,271,474,429]
     },
     {
       "id": "Luz-silk",
@@ -304,7 +370,9 @@
       "sha256": "e904bfa40fb1e0bce93d12dcadce9c9b929eed01af0196fd17989d6072e25d4a",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [474,264,474,421]
     },
     {
       "id": "Luz-01",
@@ -313,7 +381,9 @@
       "sha256": "6c00bb06337ab6f16114b8661af99443b38e9bd79a4e2c30a817f528a4560efa",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [500,271,489,436]
     },
     {
       "id": "Luz-02",
@@ -322,7 +392,9 @@
       "sha256": "f5365dade582cf988c486acb33b4f4333d04c330314dfef7dc5e741e309fbe3c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,610,665]
     },
     {
       "id": "Luz-03",
@@ -331,7 +403,9 @@
       "sha256": "b220bed78a872221467f98f59f712ec3a8bdf9a9b30b4f31fd51152eb2786f5e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,404,471]
     },
     {
       "id": "Luz-03-before",
@@ -340,7 +414,9 @@
       "sha256": "1e9621341206f2feca301b5a7823ea58baee125cbeeaf5682d4c391d5d74da32",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,393,471]
     },
     {
       "id": "Luz-Christmas",
@@ -349,7 +425,9 @@
       "sha256": "efad8efd5ca2a06e151d155daea31e4321e853b39a521c32edab7cb4940dc361",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [607,386,296,414]
     },
     {
       "id": "Luz-Valentine",
@@ -358,7 +436,9 @@
       "sha256": "553db56b38eef99d8fdc61a04da78e365ea18b20323c949bbf518d5aa5ac4b88",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [520,410,360,605]
     },
     {
       "id": "Luz-Halloween",
@@ -367,7 +447,9 @@
       "sha256": "c7d621de84996d599a0c3b14cc1fb20f7c0580962ff3c83e921767cf8a08ea93",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [510,358,600,515]
     },
     {
       "id": "Mio-hero",
@@ -376,7 +458,9 @@
       "sha256": "dd601b9f04aa84a3a131f8ebd2fc82176896e6ab7c83c0f727508f95efb12452",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [578,307,448,443]
     },
     {
       "id": "Mio-silk",
@@ -385,7 +469,9 @@
       "sha256": "7ce0d65ad8014f4ae8016c9a18dcf8c30718370755baaecf61a6b33f234ee039",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [578,286,474,457]
     },
     {
       "id": "Mio-01",
@@ -394,7 +480,9 @@
       "sha256": "1ebbf718f61a046c5a8dcd58d8f7850447e85ae9dc9529e4d8cb1551b82835f7",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [414,350,607,450]
     },
     {
       "id": "Mio-02",
@@ -403,7 +491,9 @@
       "sha256": "b92b8fbc8ae84829071914ad018f5dbc9b8bd2a3588f82546455d04723188e14",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [500,314,532,521]
     },
     {
       "id": "Mio-03-before",
@@ -412,7 +502,9 @@
       "sha256": "0e127681209b402519e164feaae89fe3edbbc4877a60b47e7379e7dcb18b8920",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [532,286,436,450]
     },
     {
       "id": "Mio-Christmas",
@@ -421,7 +513,9 @@
       "sha256": "616b8254f2fb45b5b6181c1e07a2888d2f0b0148679356197be154742f7d7b62",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [414,336,489,486]
     },
     {
       "id": "Mio-Valentine",
@@ -430,7 +524,9 @@
       "sha256": "81ecd63028d1ff676a0402e9d2077fc91b6c2655198803c665ae0c4756328ea0",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [560,328,500,515]
     },
     {
       "id": "Mio-Halloween",
@@ -439,7 +535,9 @@
       "sha256": "77ee3a6f68b7021fcd2733798cab7c9b8cfb30dee280492197f6ff44dc8c7c88",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [710,485,370,665]
     },
     {
       "id": "Selene-hero",
@@ -448,7 +546,9 @@
       "sha256": "7b29b1875982b0d7e7addde3ea37fc11f5ff425dd2f485adeb398cda4dfba334",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [500,307,474,486]
     },
     {
       "id": "Selene-silk",
@@ -457,7 +557,9 @@
       "sha256": "b8a491d6acbae709a65ced22e3b2fa7d767547a412fba49ffffb61291b260150",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [565,314,487,471]
     },
     {
       "id": "Selene-01",
@@ -466,7 +568,9 @@
       "sha256": "69af7754b72a7de02662bbc4619bad8accda247aa0290c38044e894db0cdfec6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [521,286,446,486]
     },
     {
       "id": "Selene-02",
@@ -475,7 +579,9 @@
       "sha256": "7894c5b2c6271163f7a9e1f3e80d83b0bfe1526fdbe8f6428ee598ec922ab7da",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [200,367,420,473]
     },
     {
       "id": "Selene-03",
@@ -484,7 +590,9 @@
       "sha256": "44df3c1fb5512cd7aed2d4e8506293f295c3f790b274debfb9104b5a65ac7d7a",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [520,283,490,455]
     },
     {
       "id": "Selene-Christmas",
@@ -493,7 +601,9 @@
       "sha256": "17e900034e9d02dd74dfa45130d1276907019df52f48826b11777a60618013c7",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [480,268,450,485]
     },
     {
       "id": "Selene-Valentine",
@@ -502,7 +612,9 @@
       "sha256": "7070d84d61170cd2ee558faf2fd13c98fd058bf86c3eb385401cb838fd4baa8a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [446,279,479,421]
     },
     {
       "id": "Selene-Halloween",
@@ -511,7 +623,9 @@
       "sha256": "f0cd3580f91d7a896b3a7c9f4ebed970f79155dd0390a2a2c56c39ab1ece4fc0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,468,443]
     },
     {
       "id": "Eve-hero",
@@ -520,7 +634,9 @@
       "sha256": "1f6ffa3e245bc861074bfcfeda016a5ed2c83bb0a3bc761f19f74f739901b456",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [435,279,500,450]
     },
     {
       "id": "Eve-01",
@@ -529,7 +645,9 @@
       "sha256": "01e1400ee256e582dcdd4e5800db7c5f4d15c7f5f2238d94b3d184bdecdb1bc4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [468,307,468,450]
     },
     {
       "id": "Eve-02",
@@ -538,7 +656,9 @@
       "sha256": "9576ecde02d5ab3432f075dd7920e69cf770719468977afb17d84cdcdfc13be9",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [500,440,510,643]
     },
     {
       "id": "Eve-03",
@@ -547,7 +667,9 @@
       "sha256": "755ca1c7add22c2baf3cbdc9b71b57d8d2e71759718ea0772fd1609c5bab4381",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [360,485,450,755]
     },
     {
       "id": "Eve-Christmas",
@@ -556,7 +678,9 @@
       "sha256": "caf0612900fb8d503bf4ca26afd5d07e96f66cb77bc49877e116d5d998c21ceb",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [532,300,479,479]
     },
     {
       "id": "Eve-Valentine",
@@ -565,7 +689,9 @@
       "sha256": "fb190cb3aefbf4f56b1f2250e3aaf3c3d7bbe73edfb8c921db463c1a30de28f8",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [550,388,500,568]
     },
     {
       "id": "Eve-Halloween",
@@ -574,7 +700,9 @@
       "sha256": "a24780ad0646f84322fcd75cfbb36c39e0e99cc115030abc52505173bcdc4f43",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [440,425,500,613]
     },
     {
       "id": "Lila-hero",
@@ -583,7 +711,9 @@
       "sha256": "82efb47b8307cdfbe219a8b6bb6a2eb5ff61b5be033f6a145f23ce834fb5cdf7",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [565,343,539,514]
     },
     {
       "id": "Lila-lace",
@@ -592,7 +722,9 @@
       "sha256": "9f3d4028991dedec4527b5682ad0bd0d7e88d757b337f1217bbf9000fbe98787",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [513,286,500,471]
     },
     {
       "id": "Lila-silk",
@@ -601,7 +733,9 @@
       "sha256": "131cc83c9808d92b0ed81a21ea86356c8970272c2ba7be76cbea73e7fd1010c8",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [513,307,448,479]
     },
     {
       "id": "Lila-01",
@@ -610,7 +744,9 @@
       "sha256": "6f3945ee7eb2fd18e017b5fd3aac687640fe210e3d655c80fb61d5c0c8753695",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [660,395,490,665]
     },
     {
       "id": "Lila-02",
@@ -619,7 +755,9 @@
       "sha256": "7fb93c962131594596ea5c9036f7f07db568afcd67abf740d106015237c28220",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [521,293,521,464]
     },
     {
       "id": "Lila-02-before",
@@ -628,7 +766,9 @@
       "sha256": "f21adf9f7405eeab29a025c3cf290a800e37c00147b3bd6cdba66322c07b037f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [521,293,521,464]
     },
     {
       "id": "Lila-03",
@@ -637,7 +777,9 @@
       "sha256": "9a443aee08e9fb78e2a5318d5d2b72ea0f37ec2a4988a3a1382738256489844b",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [340,407,450,660]
     },
     {
       "id": "Lila-Christmas",
@@ -646,7 +788,9 @@
       "sha256": "756908ba2fdf41f12f264dece1ddf0c6d3e66901a26d03517f9f30c1ec59afcb",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [650,425,470,725]
     },
     {
       "id": "Lila-Valentine",
@@ -655,7 +799,9 @@
       "sha256": "248ff45ebb3c274cd3d5c45ecbc33051844bbd09ff1f7e1af7b946c010ae95f8",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,479,457]
     },
     {
       "id": "Lila-Halloween",
@@ -664,7 +810,9 @@
       "sha256": "50bfe907fcab94c5137ac4f2b919d861fedc5499cffa005fe840fe37e64b1ead",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [330,313,380,523]
     },
     {
       "id": "Shanti-hero",
@@ -673,7 +821,9 @@
       "sha256": "c2b8b6e35abb8afdfadd3a38354fceb581616b88dca9b749a8ba5118cb79ceeb",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [474,286,435,486]
     },
     {
       "id": "Shanti-silk",
@@ -682,7 +832,9 @@
       "sha256": "4935216c007def0e26ac093a0e1a6e77c11c31849d9c578249aed680c49e5d01",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [526,293,487,486]
     },
     {
       "id": "Shanti-01",
@@ -691,7 +843,9 @@
       "sha256": "5cf1415ee217c6607db3ee2d98581cc70556caaf6d7fbd8008b347a8386749d8",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [404,279,382,500]
     },
     {
       "id": "Shanti-02",
@@ -700,7 +854,9 @@
       "sha256": "ab63c9ce892d45691868cb34a1a07a56a46253996d944b6064520328010f2218",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [725,329,500,436]
     },
     {
       "id": "Shanti-03",
@@ -709,7 +865,9 @@
       "sha256": "8e3018fd19e314ca3c65b63de6413b940d08849536f1d4e060f8870178fe8c70",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [710,367,480,527]
     },
     {
       "id": "Shanti-Christmas",
@@ -718,7 +876,9 @@
       "sha256": "4e345cde69b800f7e421a3daa16fff9a4bcd5d5d738733e7c24f24db16a2579b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [489,279,500,486]
     },
     {
       "id": "Shanti-Valentine",
@@ -727,7 +887,9 @@
       "sha256": "e1c1c9a269fae9b14030843e8dda76dde503a5c6b1ed6e5b88c4cb55dabadb19",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [740,460,480,580]
     },
     {
       "id": "Shanti-Halloween",
@@ -736,7 +898,9 @@
       "sha256": "599c396a6bb4e1527a357610c6c3ff421462baffd3c3459b42378f78ce604179",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [446,286,446,514]
     },
     {
       "id": "Milu-hero",
@@ -745,7 +909,9 @@
       "sha256": "fe9e2c6578a7d6c39da2784d373f91ad021ff9b2f8b4ac6fd47aa5abd5a0d13d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-lace",
@@ -754,7 +920,9 @@
       "sha256": "a3891d35cd191ec44dc8be3bd0a3889078441ff6920f7ce522416293c1680930",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-silk",
@@ -763,7 +931,9 @@
       "sha256": "1159d59446154311df05ac844106bff29d49f5157b3a44fad29cf9aca1ec8021",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-01",
@@ -772,7 +942,9 @@
       "sha256": "ff47e4f506f46d68fd425301d9fa6a59f76dcd4f3c8f7a593ba4f91be4e09e42",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-02",
@@ -781,7 +953,9 @@
       "sha256": "99949fa149a6a5912f1c321d3d756843f4b62f69574cbd9b7cd11bda0f8eaac1",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-03",
@@ -790,7 +964,9 @@
       "sha256": "7cc74397cfc984b26b4d9400c8a9b9ab67514afae4bd3ae549269a84f34cb53a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Gown",
@@ -799,7 +975,9 @@
       "sha256": "2535331e988a80fe818bfda65822aed92a141ff8b9f1266af9ad1acb6a6d6e95",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-04",
@@ -808,7 +986,9 @@
       "sha256": "f02c32d0b9b009db5f497f139fc848986984c7c703602ba94a4db68e4b71ae5b",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-05",
@@ -817,7 +997,9 @@
       "sha256": "84234a46400a13681cd358ada5d9c31f8c3be1ad0bd2f47387835bf23d970f79",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-06",
@@ -826,7 +1008,9 @@
       "sha256": "977201dea295b6fd2e96292b0ca3bcd9b6fd23083cfe461d404ba080a2ca0f1a",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Christmas",
@@ -835,7 +1019,9 @@
       "sha256": "374e4e5bc95600cdda60fb44aa809c47cd0193ecc8e21a6b98fd6ee8ab59269f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Valentine",
@@ -844,7 +1030,9 @@
       "sha256": "62e4c47b4666991001b57b3161c8373cb882992b26778386ce6f8a6530e4fbd1",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Halloween",
@@ -853,7 +1041,9 @@
       "sha256": "aba0aa59fdac565ebe9d2148d06f8b8e0619cb25ea1597631ee621a53becfacc",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Nira-hero",
@@ -862,7 +1052,9 @@
       "sha256": "6d2202cb8847865d8ce85a385979b0b27d3fad8703b6a583cba8343812faf108",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [565,279,487,464]
     },
     {
       "id": "Nira-silk",
@@ -871,7 +1063,9 @@
       "sha256": "3f63bb27e83860699eccc2f7f4d3e71c169dca0749defc8e52044b4d6362be56",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [552,271,474,443]
     },
     {
       "id": "Nira-01",
@@ -880,7 +1074,9 @@
       "sha256": "b261d4ad3ea9992c340675ad9b20841f72de70098c77b657226cd906f0761aa4",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [700,425,430,673]
     },
     {
       "id": "Nira-02",
@@ -889,7 +1085,9 @@
       "sha256": "28bc0c93379e753355028645c8047a1557812ea2f4470bb17ffbab5c2a751d1e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,436,443]
     },
     {
       "id": "Nira-03",
@@ -898,7 +1096,9 @@
       "sha256": "737614de43452234b05923953ed17228b8ab8ccabb01194134dc846d7ab9ed91",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [640,393,500,753]
     },
     {
       "id": "Nira-03-before",
@@ -907,7 +1107,9 @@
       "sha256": "f86b092ac42c372b92226dd1759d4a0ac10e95a8fbec7936115154c9776d467f",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [640,393,500,753]
     },
     {
       "id": "Nira-Valentine",
@@ -916,7 +1118,9 @@
       "sha256": "9f1b007c83d8416cca087d82488ccf489fac288a6c586fbc22910e645b9ff77c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,540,710]
     },
     {
       "id": "Nira-Halloween",
@@ -925,7 +1129,9 @@
       "sha256": "1b589ccc12d46448ef2ce289e6ea7039748e659067bf7611c6cb8d13d546389e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [382,279,446,471]
     },
     {
       "id": "Freya-hero",
@@ -934,7 +1140,9 @@
       "sha256": "ab64e26d30cafc6c88b5832c78f70ba1161694c285bc10da67102097bb9c18e1",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [500,329,565,514]
     },
     {
       "id": "Freya-silk",
@@ -943,7 +1151,9 @@
       "sha256": "a7ca5786e5869f64c80c0a76258e3b85381408de439d65c167dba82c83a9e34b",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [526,279,461,457]
     },
     {
       "id": "Freya-gala",
@@ -952,7 +1162,9 @@
       "sha256": "c28d901903b0f5778bb948ff1db704175c3751456b25af35164989a842e7eaee",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,448,429]
     },
     {
       "id": "Freya-01",
@@ -961,7 +1173,9 @@
       "sha256": "b09814a7e92a7ed4a171e89e68a369c82aa059ff2282e2310a526b14d6fcd48e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [479,300,479,486]
     },
     {
       "id": "Freya-02",
@@ -970,7 +1184,9 @@
       "sha256": "5737878ac498d4b0afa46b20d9d8ab6d518d51602c951639a363c6a512d6e60c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [580,395,470,665]
     },
     {
       "id": "Freya-03",
@@ -979,7 +1195,9 @@
       "sha256": "f75ac45816c6cef19fa7c396960130c1826213dd2621c0d2cc1a5e185867450b",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [670,367,590,607]
     },
     {
       "id": "Freya-Christmas",
@@ -988,7 +1206,9 @@
       "sha256": "c15ce04089c4e10cae25db80a59c28940012b324b76119de3b4a25d352c101ab",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [479,307,479,479]
     },
     {
       "id": "Freya-Valentine",
@@ -997,7 +1217,9 @@
       "sha256": "d0a516b747ac95dcd3d74da55e81a5369788eab35676768e4e933c0c8b0a4c5c",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [370,447,470,700]
     },
     {
       "id": "Freya-Halloween",
@@ -1006,7 +1228,9 @@
       "sha256": "7a317724fa78af6b550d002da81213c63d259aaa819040058a37f42d59df1c69",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [620,455,400,658]
     },
     {
       "id": "Yasmin-silk",
@@ -1015,7 +1239,9 @@
       "sha256": "3502752951e3ec6a7f3fb23fd3b737e1c4a7edd920c3223cc74b7e90af348648",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [721,286,591,486]
     },
     {
       "id": "Yasmin-01",
@@ -1024,7 +1250,9 @@
       "sha256": "a69d8ddb478ae7e3000e91976f7fb182adb92e692793a846665b735219d9e1df",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [436,300,425,500]
     },
     {
       "id": "Yasmin-02",
@@ -1033,7 +1261,9 @@
       "sha256": "68864c2a62e9e4c18c6854c0d33683e714f263f74abeb14c02250b653830a677",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [330,527,540,567]
     },
     {
       "id": "Yasmin-03",
@@ -1042,7 +1272,9 @@
       "sha256": "507ad4132205e1dbcfb3482f7b0780eda8241cbea25632851266fd63595013c6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [318,279,361,479]
     },
     {
       "id": "Yasmin-Christmas",
@@ -1051,7 +1283,9 @@
       "sha256": "6d83b13b3436e005a53ee03239d530c814a5310b0f40e27dfa153d54f5a23903",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [629,307,543,486]
     },
     {
       "id": "Yasmin-Valentine",
@@ -1060,7 +1294,9 @@
       "sha256": "586209a0d24b7279a39c0e2356c8c7a14a38bcf19693abada1de95b1b67724c5",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [575,300,575,479]
     },
     {
       "id": "Yasmin-Halloween",
@@ -1069,7 +1305,9 @@
       "sha256": "25d9245e500ff447a2a9b040f117b81399304319a84528c21039e8685cd6981b",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [530,410,540,635]
     },
     {
       "id": "Viola-hero",
@@ -1078,7 +1316,9 @@
       "sha256": "73dc6b603a0356869161b9d4c1b4d1b59cf746f37187644cebbd919c6ea835f6",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [552,314,422,471]
     },
     {
       "id": "Viola-lace",
@@ -1087,7 +1327,9 @@
       "sha256": "0a31b36de74c1181de9a64f7e136c0ca029413496ea23abd8ee6213d336b6001",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [539,336,435,486]
     },
     {
       "id": "Viola-silk",
@@ -1096,7 +1338,9 @@
       "sha256": "e80ffa18791ae0f9052b56d65813f9520febd48b28121aac6d82f3c9dc7b499d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [656,293,526,479]
     },
     {
       "id": "Viola-01-before",
@@ -1105,7 +1349,9 @@
       "sha256": "dcc1cf106cb7bb0073d2ac15846da939e9643a176c4628eb082fedba80200233",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [479,343,457,536]
     },
     {
       "id": "Viola-02",
@@ -1114,7 +1360,9 @@
       "sha256": "40926f5eabe7b6d370ffd7f606b5bef3e6d45ae7d75f728bae9ace88831d18af",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,414,471]
     },
     {
       "id": "Viola-03",
@@ -1123,7 +1371,9 @@
       "sha256": "62fbcb2e474ce717dde7f3554abba3fc1540f52822ac95f45b46f0220958f269",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [530,545,460,785]
     },
     {
       "id": "Viola-Christmas",
@@ -1132,7 +1382,9 @@
       "sha256": "13f63ef1f39c75aaf109f6fd9c65e9a4dada6e749598ee2a75f9c6ec7f711b72",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [440,470,620,688]
     },
     {
       "id": "Viola-Valentine",
@@ -1141,7 +1393,9 @@
       "sha256": "ff064fea505e004ca5bbb1bde944343afa006218d0b9134e16a54593f100e27f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [436,350,607,436]
     },
     {
       "id": "Viola-Halloween",
@@ -1150,7 +1404,9 @@
       "sha256": "53d4d8ec68c0ecb50ddd82ea0f3a23f6b943e6c4ca0bb3821b87a6bc24eab362",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,329,486]
     },
     {
       "id": "Ember-hero",
@@ -1159,7 +1415,9 @@
       "sha256": "475ebc444f18e635b08dcb58a93cfe05fb6bbc153ac32df89f905c46e063564c",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [526,293,448,457]
     },
     {
       "id": "Ember-silk",
@@ -1168,7 +1426,9 @@
       "sha256": "bd2047ca0f7b4bff20d9875a723699bada4c7787f8ae801aa09ccbaf90024c2e",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [539,300,461,471]
     },
     {
       "id": "Ember-01",
@@ -1177,7 +1437,9 @@
       "sha256": "464790b0684597fe414df8fe10a96ab22f3d7b18f1f6721fff46be6c28a52d11",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [436,300,393,429]
     },
     {
       "id": "Ember-02",
@@ -1186,7 +1448,9 @@
       "sha256": "1cb12034b2cad3ebc28d95880b0307124c07d57ed2b655eedc2de5954d166556",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [660,567,380,607]
     },
     {
       "id": "Ember-02-before",
@@ -1195,7 +1459,9 @@
       "sha256": "b2252bdc191bc5947fa6575ed8f5fa4f1b3179fa0780cd972ad74aa99ce67207",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [660,553,380,593]
     },
     {
       "id": "Ember-03",
@@ -1204,7 +1470,9 @@
       "sha256": "363c9d2930dcfd6a26305c84c9ff9e1267cea6de45fdacaf0f43045456b6dfa8",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [390,513,480,780]
     },
     {
       "id": "Ember-Christmas",
@@ -1213,7 +1481,9 @@
       "sha256": "8690bbe3aea974c9f7bd588343d60840cb11ca2859ed4b39a5969e697aae4a5f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [414,314,393,521]
     },
     {
       "id": "Ember-Valentine",
@@ -1222,7 +1492,9 @@
       "sha256": "a4436f00d51e67726e1ca2ba320ab415b29ef1150bdc44cd3742b076dde59f3b",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [570,403,650,590]
     },
     {
       "id": "Ember-Halloween",
@@ -1231,7 +1503,9 @@
       "sha256": "223dfea36a0f833ce92338599bca861dfa91ccf84e662090c9f8f26fe373af44",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [690,440,500,710]
     },
     {
       "id": "Iris-01",
@@ -1240,7 +1514,9 @@
       "sha256": "1398197f737ce0a6c635bc495cb895bbb8d25f4a4a50aca5acfb33ce85a2d803",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [639,271,479,421]
     },
     {
       "id": "Iris-02",
@@ -1249,7 +1525,9 @@
       "sha256": "d277433d2431e802d3e141fdf0eaf587b94f04e92d0deab18e3630a67224308d",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [330,500,520,687]
     },
     {
       "id": "Iris-03-before",
@@ -1258,7 +1536,9 @@
       "sha256": "2e26a5f6d2e7aa7ab69a3764b69864b95d5e04d802b02db55fb6104327df2eda",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [0,0,480,747]
     },
     {
       "id": "Iris-Valentine",
@@ -1267,7 +1547,9 @@
       "sha256": "18c0533474c5768d599823a258167b863478cf43c14dbbec702fbc72c07d8887",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [450,418,410,650]
     },
     {
       "id": "Iris-Halloween",
@@ -1276,7 +1558,9 @@
       "sha256": "8322d297d9f6ce1d7be57e4ead78c11e1397857756f7433df64efd318be0332b",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [400,513,530,660]
     },
     {
       "id": "Vesper-silk",
@@ -1285,7 +1569,9 @@
       "sha256": "a9df7ed186ba6168c9114b9f254a605ff01e0fb5beebfe9e6519549365a1f192",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [370,300,487,457]
     },
     {
       "id": "Vesper-01-before",
@@ -1294,7 +1580,9 @@
       "sha256": "e9a1138fd08b65a77e3cc9e069dd15c1ea09ae2f2d8ba2d2d2eb283a9140f824",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [543,286,425,450]
     },
     {
       "id": "Vesper-02-before",
@@ -1303,7 +1591,9 @@
       "sha256": "44a78e718d1ed3bcf52f9bec4e280190ec33899fbb1e42bf8834d8629cfa4682",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [520,410,450,635]
     },
     {
       "id": "Vesper-03",
@@ -1312,7 +1602,9 @@
       "sha256": "11021d68482ff4cac4dd5a84c917c3e2ceda270d3a8bfc378835f11f59c383ba",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,457,429]
     },
     {
       "id": "Vesper-Christmas",
@@ -1321,7 +1613,9 @@
       "sha256": "0a5a8122320fec3d551457b3279fe53d29af21f6555207c8f9437207c4da70c2",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [400,448,470,718]
     },
     {
       "id": "Vesper-Valentine",
@@ -1330,7 +1624,9 @@
       "sha256": "491cf15469e359119883e1304d4f2f2b694b69f2637b6bb80c91eea1e8b9e15e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [468,279,532,443]
     },
     {
       "id": "Vesper-Halloween",
@@ -1339,7 +1635,9 @@
       "sha256": "bd58036608fbc09df20c170cf050ecce51c52a782c9a80d1b5ab75ff938bfb8d",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [607,393,339,400]
     },
     {
       "id": "Ren-hero",
@@ -1348,7 +1646,9 @@
       "sha256": "18b323b0d79fa2eec47822e37ae53a910394e8010efdee163a0ad8c845b69641",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [656,329,552,486]
     },
     {
       "id": "Ren-silk",
@@ -1357,7 +1657,9 @@
       "sha256": "76d11c164bc68bd0003641139246ff0b0d660c08746c417d6504e0cee5595f4d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [630,279,513,471]
     },
     {
       "id": "Ren-01",
@@ -1366,7 +1668,9 @@
       "sha256": "dc021510b6504001843d296c2181a03f0848ca957aa526bc58686c4bd3a97d82",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [564,314,457,464]
     },
     {
       "id": "Ren-02",
@@ -1375,7 +1679,9 @@
       "sha256": "469a7ec472a30bc1b603a97ec51202780a2053feefb9e1da6311cfd674758fc4",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [360,485,470,658]
     },
     {
       "id": "Ren-03-before",
@@ -1384,7 +1690,9 @@
       "sha256": "8526651a779a7e30d60db0d803b58f93b431f04a46b24f93d1c213563dd8c4fe",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,382,464]
     },
     {
       "id": "Ren-Christmas",
@@ -1393,7 +1701,9 @@
       "sha256": "1c2749308f89f9a4ed7a91918dc3fdfafe043722ff7d9bb3126132597cbf2408",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [350,379,543,507]
     },
     {
       "id": "Ren-Valentine",
@@ -1402,7 +1712,9 @@
       "sha256": "2b14e184ec8d3011c7d0758bce33714f73fdc88c000661129c7ae7363f5de641",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [290,527,560,553]
     },
     {
       "id": "Ren-Halloween",
@@ -1411,7 +1723,9 @@
       "sha256": "673e593ec65a654fc0e57d93c7ad9458fd13b2ee3908a7219b3497ef85800a2c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [650,470,520,680]
     },
     {
       "id": "Marina-01-before",
@@ -1420,7 +1734,9 @@
       "sha256": "8754871444b465fc679824edbcb2d2340cc3718a98ba41a0df4bc46c0dde3940",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [457,279,436,486]
     },
     {
       "id": "Marina-02",
@@ -1429,7 +1745,9 @@
       "sha256": "53b591489b9193924827380c008403f5efb2edc0e97aa642f9f8a0d92a151f75",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [610,353,520,647]
     },
     {
       "id": "Marina-03",
@@ -1438,7 +1756,9 @@
       "sha256": "6731b06c3741676d438ae4f7eeef3f8856948549509c9d7c139ef944c430a0ae",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,470,680]
     },
     {
       "id": "Marina-Christmas",
@@ -1447,7 +1767,9 @@
       "sha256": "aa3889326c5d80404177aea6c141d77c9510158ae9ff6bdd569fc62683b4b60b",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [340,335,460,515]
     },
     {
       "id": "Marina-Halloween",
@@ -1456,7 +1778,9 @@
       "sha256": "9c91119c0b7705150b7e4bda82efe5292f9a14b2fac7701e9dd2b1a150773ab0",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [400,395,520,665]
     },
     {
       "id": "Ruby-hero",
@@ -1465,7 +1789,9 @@
       "sha256": "f97b30703e605da2d354eb40bd3a31974303701c1bd4e35d2b54c4dfaf02cb54",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [721,279,604,436]
     },
     {
       "id": "Ruby-silk",
@@ -1474,7 +1800,9 @@
       "sha256": "89097301db09988f3766f36ab4a840451b07ccbcd4a7af682b988a73241486ef",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [604,286,565,407]
     },
     {
       "id": "Ruby-01",
@@ -1483,7 +1811,9 @@
       "sha256": "ea64f068b3529169c1acd900f706e5714990777739dd33199000effb8c7d5e44",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [318,300,479,514]
     },
     {
       "id": "Ruby-02",
@@ -1492,7 +1822,9 @@
       "sha256": "c40e7da08f357e32c5f4f2b727a7872549cb3aef69c69ee479889120f0a25f77",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [720,507,490,680]
     },
     {
       "id": "Ruby-03",
@@ -1501,7 +1833,9 @@
       "sha256": "c67ab3ddf44d37e24daa37b649d257778ab33eaebf4a7c5d167d90c3df09ad36",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,404,400]
     },
     {
       "id": "Ruby-Christmas",
@@ -1510,7 +1844,9 @@
       "sha256": "e1cb30937fbfbd2bd9b19566bb24f2bfc2b6ca1e8f94aa989cff652ba95be5e2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [446,343,564,500]
     },
     {
       "id": "Ruby-Valentine",
@@ -1519,7 +1855,9 @@
       "sha256": "414d577cbf13d11809e8b261256b32d9a4bb317937f2981e921fa5ebaad0d0a8",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [570,343,480,485]
     },
     {
       "id": "Zora-hero",
@@ -1528,7 +1866,9 @@
       "sha256": "76e94a614be7e8ef7923afd6e223da31c04b0e4730cecb384fe5c658124737b1",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [474,293,526,471]
     },
     {
       "id": "Zora-01",
@@ -1537,7 +1877,9 @@
       "sha256": "fe390eb8c64d4b23869505fb5caf74776f5c94debc98f6f84c879bafa1202a9b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [393,307,511,464]
     },
     {
       "id": "Zora-02",
@@ -1546,7 +1888,9 @@
       "sha256": "67610e2a28cd7e4fa44418ffe9309fd539da07abd1a4ff4e4dfbfcc78e42b158",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [500,367,520,727]
     },
     {
       "id": "Zora-03",
@@ -1555,7 +1899,9 @@
       "sha256": "048e17817880ca23fadb3ad46981b06a4dfa23437ff556dd1ae49137c12f8c49",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,511,486]
     },
     {
       "id": "Zora-Christmas",
@@ -1564,7 +1910,9 @@
       "sha256": "85eaae2fc6631dc5f183c73763f0ef83b0c652ea40e57b9e9064143d8eeecf6d",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [489,300,468,493]
     },
     {
       "id": "Zora-Halloween",
@@ -1573,7 +1921,9 @@
       "sha256": "c0486a0e3d836ad12a4c8c568b30f235e8731336ca4626ba6da7f95823acd8f5",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [470,313,540,507]
     },
     {
       "id": "Aurelia-03",
@@ -1582,7 +1932,9 @@
       "sha256": "58a21a7a405c51284efdb9d9da98f92f66cf70975d9917b850b40d267dcad46f",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [340,580,590,513]
     },
     {
       "id": "Aurelia-03-before",
@@ -1591,7 +1943,9 @@
       "sha256": "82a45b90a474131ae8951b5386afc4902ba8ff131945c2e9ae9349910a78c2cb",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [340,580,590,513]
     },
     {
       "id": "Aurelia-Christmas",
@@ -1600,7 +1954,9 @@
       "sha256": "74433b21a1592511c06f7c2e3bd8f742905437a70ecec14f60b3bf151b2adc36",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [564,307,479,464]
     },
     {
       "id": "Aurelia-Valentine",
@@ -1609,7 +1965,9 @@
       "sha256": "a70e56240dd2769871174db1bad7855a3942d7a0016e45b1ae712674a3fb910e",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [360,287,460,567]
     },
     {
       "id": "Aurelia-Halloween",
@@ -1618,7 +1976,9 @@
       "sha256": "4a7b678f166a955bd3b5121684b91680d4060f0396aecd8072b3510d642658d1",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [680,538,420,688]
     },
     {
       "id": "Neve-hero",
@@ -1627,7 +1987,9 @@
       "sha256": "d567c74c4f47fa5714729d916c327744adb1a84d976c87822e1bb5c5cf1f265d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [630,300,500,471]
     },
     {
       "id": "Neve-lace",
@@ -1636,7 +1998,9 @@
       "sha256": "6f978e87b948bee380456a680782b34aa12a8e07293da379f555ef73f8350f8d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [630,300,500,471]
     },
     {
       "id": "Neve-silk",
@@ -1645,7 +2009,9 @@
       "sha256": "40ffe55b9f922d3417145df778ebf33e07b57d8eacf167f598d535d4a4050f34",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [630,300,500,471]
     },
     {
       "id": "Neve-01",
@@ -1654,7 +2020,9 @@
       "sha256": "f1262576770568678fb8a8307f9da5a4b83ffe7a372ab711512ad6c899abd05c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [320,320,450,478]
     },
     {
       "id": "Neve-02",
@@ -1663,7 +2031,9 @@
       "sha256": "d9f1a735deaaac0af44c190b33312e484442619cb172076417e472a1e803255c",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [450,305,480,545]
     },
     {
       "id": "Neve-04",
@@ -1672,7 +2042,9 @@
       "sha256": "b533fc3a30525d5e95aac5ccedbc59c314407e1c36c89484acd1d45e1ac65fec",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [554,314,489,479]
     },
     {
       "id": "Neve-05",
@@ -1681,7 +2053,9 @@
       "sha256": "986930d941997266a9f24d3dca4686a82804fe73b8a7480e435b9a808977ef63",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [640,473,540,647]
     },
     {
       "id": "Neve-06",
@@ -1690,7 +2064,9 @@
       "sha256": "9525c1d887244f543284450d290debdc27418ab17072ed21fe8fe715197d55b2",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,580,598]
     },
     {
       "id": "Neve-Valentine",
@@ -1699,7 +2075,9 @@
       "sha256": "a8d535a165b0952ee548bb9a94861db4e291ae20b3133da19741a8b16e33ae91",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [470,350,430,568]
     },
     {
       "id": "Dahlia-hero",
@@ -1708,7 +2086,9 @@
       "sha256": "cf10dc37483359e91ef0d993516edd07efc10f4c77771a7a7c75f5fbd901e3fb",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [630,350,539,543]
     },
     {
       "id": "Dahlia-lace",
@@ -1717,7 +2097,9 @@
       "sha256": "df94ce490cc949bff3a30600490ae2cdb18892f9ed54627e14eaa39ed2e39075",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [526,307,448,471]
     },
     {
       "id": "Dahlia-01",
@@ -1726,7 +2108,9 @@
       "sha256": "ad87d47af387364a6b6127e5e4e58140ea70749daad02298d3089ce8d508eb90",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [479,307,436,471]
     },
     {
       "id": "Dahlia-02",
@@ -1735,7 +2119,9 @@
       "sha256": "475ebf40e85630539f208ad7b29bd425447206da5609574b13fbd71981703ad0",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [610,380,600,568]
     },
     {
       "id": "Dahlia-03",
@@ -1744,7 +2130,9 @@
       "sha256": "d346739975a57f563d44f49a597161259eee356a82643dfe375e2e7fbd3ee84a",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [330,567,590,500]
     },
     {
       "id": "Dahlia-Christmas",
@@ -1753,7 +2141,9 @@
       "sha256": "6fb41c5a0d9b13c7864c27fa9c23ded1bcacb9e3307335e5fee1695f734464ea",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,521,471]
     },
     {
       "id": "Dahlia-Valentine",
@@ -1762,7 +2152,9 @@
       "sha256": "a8b9a31ea948ea6d5c430ba5fb88abd0c6bed5031170a311b512eb146c2d9f22",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [680,540,540,687]
     },
     {
       "id": "Dahlia-Halloween",
@@ -1771,7 +2163,9 @@
       "sha256": "c4d32774dbf7b19ddae5c0ad53b83224da2972303b85ae68b70e14ae246a0155",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [650,328,610,538]
     },
     {
       "id": "Lyra-hero",
@@ -1780,7 +2174,9 @@
       "sha256": "437895782ed9839d79e373e97af1315b64bcfd8207ec7f5d23925866e4c3593d",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [435,300,487,457]
     },
     {
       "id": "Lyra-silk",
@@ -1789,7 +2185,9 @@
       "sha256": "4203e0f585746ee1a03fdb522838077150699d0c92d370b9f39f085239e38316",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [513,271,409,436]
     },
     {
       "id": "Lyra-01",
@@ -1798,7 +2196,9 @@
       "sha256": "9acd2763168f0db4ab772ab3eadd566e27df6e3e8ca2b41727e4c7edd4a06b11",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [457,286,446,486]
     },
     {
       "id": "Lyra-02",
@@ -1807,7 +2207,9 @@
       "sha256": "36ddb1589369eedc5a266218ed438d8c63363523783a1ae474e196efb8696e72",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,540,710]
     },
     {
       "id": "Lyra-03",
@@ -1816,7 +2218,9 @@
       "sha256": "5057069e682508547c1f066a36b6eaaeadc7f54f538749e2672dc8999ed89b52",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [330,393,470,660]
     },
     {
       "id": "Lyra-Christmas",
@@ -1825,7 +2229,9 @@
       "sha256": "a7f4936f332231898d2235db141f18aa6d181a55fc1bda45e0c4afb59624de52",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [540,320,490,530]
     },
     {
       "id": "Lyra-Valentine",
@@ -1834,7 +2240,9 @@
       "sha256": "e0c1ffb5fce0ad3fb1a33e22c839bd96c8375d95eb4c50c46b3e5c710269035b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [521,314,468,479]
     },
     {
       "id": "Calia-hero",
@@ -1843,7 +2251,9 @@
       "sha256": "48859f0041eba59d22b7cce98bf6063b6f443632cef8db17aafddd51ea4c8355",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [448,279,487,471]
     },
     {
       "id": "Calia-silk",
@@ -1852,7 +2262,9 @@
       "sha256": "a640c88c710beabfe7fc2ec89e8a0905417a4e0e73162448ff4e927384962bf9",
       "width": 552,
       "height": 1003,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [422,257,396,443]
     },
     {
       "id": "Calia-01",
@@ -1861,7 +2273,9 @@
       "sha256": "47ae34eda6f5877502efa32035d23151f7a734d81a491f7cceb8ab7c16e46d6a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [446,314,479,464]
     },
     {
       "id": "Calia-02",
@@ -1870,7 +2284,9 @@
       "sha256": "7f0f7e9663a3a05b0603a40c905092ad51fc9dc0750cb38d9d5337bae9d937ad",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [560,447,550,727]
     },
     {
       "id": "Calia-03",
@@ -1879,7 +2295,9 @@
       "sha256": "e3a281ac77f5885379cc9f2db370121f58fc4f62ea16d1ef76101e88a4406774",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,436,464]
     },
     {
       "id": "Calia-Christmas",
@@ -1888,7 +2306,9 @@
       "sha256": "0c2d59d623b32b3b510d4af7437f281ad9d783d336ef4437e5e32d384c85f96e",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [520,380,420,658]
     },
     {
       "id": "Calia-Valentine",
@@ -1897,7 +2317,9 @@
       "sha256": "3dcb72b53fc33e90e146fa657e335f469ed3257508b9ca0e5fc1b85f4d39245c",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [610,420,410,540]
     },
     {
       "id": "Calia-Halloween",
@@ -1906,7 +2328,9 @@
       "sha256": "3ba6cfc9997ae5722a4d137dbaf1d8222729a7063f130273a7b4100c378b2276",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [530,545,490,740]
     },
     {
       "id": "Ondine-01",
@@ -1915,7 +2339,9 @@
       "sha256": "6620366ce5c67468db45db38c48a38e406cb6d94dc4efa96b49c7cc9284f4673",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [468,314,436,464]
     },
     {
       "id": "Ondine-02",
@@ -1924,7 +2350,9 @@
       "sha256": "7ba171dfc49217f45d51474f4ab16aa680f8981131c58489e91fc9e7c229058f",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [0,0,430,680]
     },
     {
       "id": "Ondine-03",
@@ -1933,7 +2361,9 @@
       "sha256": "864d593dc5e849be4e1554d8974ff82767e6317ecc15c4b5b27ac926691a4dd1",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [350,367,450,607]
     },
     {
       "id": "Ondine-Valentine",
@@ -1942,7 +2372,9 @@
       "sha256": "08e09a927042f6ea706d546161edb2bf31cd854c8c052587732a56b3b5e60a3b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [500,250,489,450]
     },
     {
       "id": "Ondine-Halloween",
@@ -1951,7 +2383,9 @@
       "sha256": "64f8f7532cbc4f9c916f396334cba2c30ca009460ef42afd9d2b4ac45f594fef",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [457,307,457,479]
     },
     {
       "id": "Rosa-Seaside",
@@ -1960,7 +2394,9 @@
       "sha256": "33affaff32cc821c206ea3037292883dcd77e47511c81e55bddb14a6c7bf8fea",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [479,264,521,436]
     },
     {
       "id": "Rosa-Nocturne",
@@ -1969,7 +2405,9 @@
       "sha256": "312f5b101a08f818dce9f2d4fd360ea74d14e4ddf131fcb6d9c0db59a7ef3c9a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [629,321,393,450]
     },
     {
       "id": "Amara-Seaside",
@@ -1978,7 +2416,9 @@
       "sha256": "677e0e8a22855e585666d091cd4b5441d6e41d8363c7c746805344a17faaff00",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [500,293,500,464]
     },
     {
       "id": "Yunlan-Seaside",
@@ -1987,7 +2427,9 @@
       "sha256": "088dfd182ad7eeddb058981b794abfd2a32b03eea4ce5948803e909f8dfd13f4",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [400,500,400,687]
     },
     {
       "id": "Yunlan-Nocturne",
@@ -1996,7 +2438,9 @@
       "sha256": "f74023c4d743b03283ec2c3a9017bcaa6a27c46e2482fae2d096f9d1fc784e55",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [670,410,460,605]
     },
     {
       "id": "Luz-Seaside",
@@ -2005,7 +2449,9 @@
       "sha256": "5f6a69250b907afb8902de8fc0176e2f2e13935b8eea7d9c53a07b607fb3efc0",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [490,320,550,485]
     },
     {
       "id": "Luz-Nocturne",
@@ -2014,7 +2460,9 @@
       "sha256": "db85f0a70bba5b05d9e6499cc972046622c90d8eca44240c21df550a01e82161",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [371,314,468,471]
     },
     {
       "id": "Mio-Seaside",
@@ -2023,7 +2471,9 @@
       "sha256": "2b61cd1db35d233a66558e50e8cd16af116dc567178c6eb8e0758ecb081acae1",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [564,264,479,443]
     },
     {
       "id": "Mio-Nocturne",
@@ -2032,7 +2482,9 @@
       "sha256": "48971247ea6a11e257a60bf929565cf12a97f12d3fc4d10a5dbeed0e50f3054a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [446,279,457,479]
     },
     {
       "id": "Selene-Seaside",
@@ -2041,7 +2493,9 @@
       "sha256": "a09084d06f6d78032d91546b5f7a2505c91a8aef9830fa3ae82bac20d383ba48",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [340,407,480,633]
     },
     {
       "id": "Selene-Nocturne",
@@ -2050,7 +2504,9 @@
       "sha256": "83d94bce909014904621cd5b4ce4b49bcc63c3fa06e623c2013e8951b02d9133",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [468,286,489,457]
     },
     {
       "id": "Eve-Seaside",
@@ -2059,7 +2515,9 @@
       "sha256": "6ab802db253cfa73b7784cad241c8c58fbaa923cc14c23094777dd263a3b70af",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [511,321,414,450]
     },
     {
       "id": "Eve-Nocturne",
@@ -2068,7 +2526,9 @@
       "sha256": "c0da24549a4f0d91ec9737b0fc702359578503aa7aff90ebd0839f83cb709d15",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [440,373,420,560]
     },
     {
       "id": "Lila-Seaside",
@@ -2077,7 +2537,9 @@
       "sha256": "3458ba7f730ed6cd76b622c6b7c9559d3922516b2c42eb6a84ee841cbeab6f83",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,279,479,443]
     },
     {
       "id": "Lila-Nocturne",
@@ -2086,7 +2548,9 @@
       "sha256": "93a488990703759ddd1ad59460f071c9f9a650732a007e64bbfb8e5ddbfee62c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [500,279,479,471]
     },
     {
       "id": "Shanti-Seaside",
@@ -2095,7 +2559,9 @@
       "sha256": "612e7dad1548ec3905b3d410301628c41f18fcad9355d8666e0e6999e8cb07f9",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [760,567,440,513]
     },
     {
       "id": "Milu-Seaside",
@@ -2104,7 +2570,9 @@
       "sha256": "15b4a6e89ead820224a5e3ea1f85f1d6ad70221c55e7b337c69292696918067e",
       "width": 1285,
       "height": 2335,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Nocturne",
@@ -2113,7 +2581,9 @@
       "sha256": "2a43b0521c0144e12f29cd1baef7b1a92a1ce667f4160957181d8f4030f18c19",
       "width": 1314,
       "height": 2388,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Present",
@@ -2122,7 +2592,9 @@
       "sha256": "e339753a431fad77a96170bf2320c6f14f77208e3f650ac1c93199b11bd0bff1",
       "width": 1251,
       "height": 2273,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Splash",
@@ -2131,7 +2603,9 @@
       "sha256": "d69f61f5e68a128d91f659001cf12d40bc7d433736f3fd2a9040360818319204",
       "width": 1171,
       "height": 2127,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Nira-Seaside",
@@ -2140,7 +2614,9 @@
       "sha256": "8ceaef365412e3c8faa23023b9ee3fb24f6ee2bf191f4f6e925075b7a62f603c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [425,271,425,414]
     },
     {
       "id": "Nira-Nocturne",
@@ -2149,7 +2625,9 @@
       "sha256": "ecb7e37161cec39508160291a8b6080224b9026d36ce3a2d08f7143476db63d4",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [600,367,540,607]
     },
     {
       "id": "Freya-Seaside",
@@ -2158,7 +2636,9 @@
       "sha256": "8f116a650c1a1d2608c8e6af62ba81d974dae3fb23d807c8b40bf65a0695b9ea",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [479,293,436,457]
     },
     {
       "id": "Freya-Nocturne",
@@ -2167,7 +2647,9 @@
       "sha256": "d0d0d345a641af5acec876070173959c1d5fa3db5f082f79642dd2d09294ed6f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [425,293,457,479]
     },
     {
       "id": "Yasmin-Seaside",
@@ -2176,7 +2658,9 @@
       "sha256": "dee22c3078fc91c75affd0740a84a6e0a029196060f80403784fbd7eb3a37901",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [640,425,520,635]
     },
     {
       "id": "Yasmin-Nocturne",
@@ -2185,7 +2669,9 @@
       "sha256": "46feb6b2b57390e85955626da35e5bc0e7eea25971f1f959df4223134f7d7478",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [682,314,575,479]
     },
     {
       "id": "Viola-Seaside",
@@ -2194,7 +2680,9 @@
       "sha256": "65c345471ed08c467e1d816ce20c48dabff216767cd299138a6c8a1dcf5758d4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [414,350,596,450]
     },
     {
       "id": "Viola-Nocturne",
@@ -2203,7 +2691,9 @@
       "sha256": "116b56df638d9a9e0e490c1359ed25a74f1b0e5884226ec804a1c795bed82fef",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [425,350,596,450]
     },
     {
       "id": "Ember-Seaside",
@@ -2212,7 +2702,9 @@
       "sha256": "0f86cc87c07d6466013c3d81d1989394136b30d47e02d97cbe7519e75e2363c0",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [540,313,500,448]
     },
     {
       "id": "Ember-Nocturne",
@@ -2221,7 +2713,9 @@
       "sha256": "c536a38641648e55e5f869aa3ef11a241fce83c92940507a34fddf5bdfdb5b6b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [618,371,457,514]
     },
     {
       "id": "Iris-Seaside",
@@ -2230,7 +2724,9 @@
       "sha256": "e3361bc1523c2a4224069f7771a3ef75b6d9378090ce6580badcda21eae6cfe1",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [540,407,470,660]
     },
     {
       "id": "Iris-Nocturne",
@@ -2239,7 +2735,9 @@
       "sha256": "b4710e429499018444452d3d7c559352dbd35c02392846c56269508d7af8f5d3",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [630,473,530,580]
     },
     {
       "id": "Vesper-Seaside",
@@ -2248,7 +2746,9 @@
       "sha256": "5bdf88a6826bf4593891ddca5953ae9a96f023bd7a4e76d67b855b30e2da3834",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [532,321,564,436]
     },
     {
       "id": "Vesper-Nocturne",
@@ -2257,7 +2757,9 @@
       "sha256": "73a732a3127504b7db8472f9e4402aa081ccd00ad7b82637b3ac1d1024159836",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [521,293,468,436]
     },
     {
       "id": "Ren-Seaside",
@@ -2266,7 +2768,9 @@
       "sha256": "adaaf005af2d90db305f2bb544b863e183d85c0acc9f5639c60aeeacd59b31f9",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [600,433,440,620]
     },
     {
       "id": "Ren-Nocturne",
@@ -2275,7 +2779,9 @@
       "sha256": "2efeac66dca44c055a2eefa47f8e61e2a93becdaff0f0d720eef02acdf7fccfd",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [393,343,479,479]
     },
     {
       "id": "Marina-Nocturne",
@@ -2284,7 +2790,9 @@
       "sha256": "94f984622f4f893607d85fbecd4425d30cfd9a42881f393cb179000d4e8dc7a6",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [390,380,460,620]
     },
     {
       "id": "Ruby-Seaside",
@@ -2293,7 +2801,9 @@
       "sha256": "8fbcb82a70aa0c9e952b4927bf54a28f516a3f5ad81987ccb67e389ce0c28c72",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [489,314,532,464]
     },
     {
       "id": "Ruby-Nocturne",
@@ -2302,7 +2812,9 @@
       "sha256": "bf9cd4ace986eb8d5182c57192e1e8ea1aab2da3646329535ea14d9d52b8b6e3",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [440,320,600,470]
     },
     {
       "id": "Zora-Seaside",
@@ -2311,7 +2823,9 @@
       "sha256": "c254d4bb9beb3bab18af0565a1f7c738d558a42d045ffc6c5133f20f1d874cb1",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [446,321,500,507]
     },
     {
       "id": "Zora-Nocturne",
@@ -2320,7 +2834,9 @@
       "sha256": "5c707be0539e487c85e39653037a2edb46f17466b761b6c5a9674bb3f9786e78",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [500,293,532,471]
     },
     {
       "id": "Aurelia-Seaside",
@@ -2329,7 +2845,9 @@
       "sha256": "bc5299c4648bc5919066a3af7f8dd4fec0417356397266104adc4266dc767387",
       "width": 2304,
       "height": 1728,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [390,460,480,660]
     },
     {
       "id": "Aurelia-Nocturne",
@@ -2338,7 +2856,9 @@
       "sha256": "fd766b5e308cab246d6bec398eeb8d5f12e0dba2dd35a49a7524c71a50c32c55",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [480,448,540,635]
     },
     {
       "id": "Dahlia-Seaside",
@@ -2347,7 +2867,9 @@
       "sha256": "4c003504b2c1f9252721b65be693db68c4953ad094c0fe1dde4361b4e2bd9cb0",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [370,350,440,598]
     },
     {
       "id": "Dahlia-Nocturne",
@@ -2356,7 +2878,9 @@
       "sha256": "35539ca38fcbe31be0b8c4bb281fa81998be0f617a57953f496d850fe1290492",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [414,307,468,457]
     },
     {
       "id": "Lyra-Seaside",
@@ -2365,7 +2889,9 @@
       "sha256": "339cfe06d5493d0ed690f1ff4b37f194e2785817b902d3dac7fc0623e62c15e8",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [500,320,570,433]
     },
     {
       "id": "Lyra-Nocturne",
@@ -2374,7 +2900,9 @@
       "sha256": "aa80e3d252a37aa8af1a834ef1d6fdda6fd07dcd36dc1e8f270d645239b4821f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [414,286,457,471]
     },
     {
       "id": "Calia-Seaside",
@@ -2383,7 +2911,9 @@
       "sha256": "ae1cedf7ed6e4075a58eeab74eae05437a61b65a14095538003b01ae1e55f773",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [490,418,440,665]
     },
     {
       "id": "Calia-Nocturne",
@@ -2392,7 +2922,9 @@
       "sha256": "c5435d08b931e03364209b8f182e5882cb79a1f96b36bc8105953c34dd05abfe",
       "width": 1728,
       "height": 2304,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [420,298,490,507]
     },
     {
       "id": "Milu-Duet",
@@ -2401,7 +2933,9 @@
       "sha256": "8dc24a6a31be87c92d9560139a5933c37df0ef450b0822f0560bae5b8b297320",
       "width": 1024,
       "height": 1536,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Neve-Pick01",
@@ -2410,7 +2944,9 @@
       "sha256": "fb30c037aa73e56ff63c26a81e932d9ecc7e61129132591b4730e35816b3db5d",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [0,0,414,457]
     },
     {
       "id": "Neve-Pick02",
@@ -2419,7 +2955,9 @@
       "sha256": "6d81262c7297fd9de6b5330454e5e79559ea913f4dcd344570169d7021533695",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [479,321,307,500]
     },
     {
       "id": "Neve-Pick03",
@@ -2428,7 +2966,9 @@
       "sha256": "6b01cac233702f34964b015295941ca8bd944f1b0a046836f270661f9a3c77a2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [479,321,307,500]
     },
     {
       "id": "Neve-Pick04",
@@ -2437,7 +2977,9 @@
       "sha256": "723cdb9565aaa9314133b65ffafad332133279fd7e7c1e61b8c228c9daafc918",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,421,436,650]
     },
     {
       "id": "Neve-Pick05",
@@ -2446,7 +2988,9 @@
       "sha256": "8cf283abe616be3aa1c8f2cf04906effb09cf92b80e05f49048b8bacd0308696",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [479,321,307,500]
     },
     {
       "id": "Calia-Pick01",
@@ -2455,7 +2999,9 @@
       "sha256": "061f3e342d018b726d96928d4b147314de45ebe1b9f77f615f978a02864110b9",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,296,450]
     },
     {
       "id": "Calia-Pick02",
@@ -2464,7 +3010,9 @@
       "sha256": "ac175393069e0d5f21cd6bbb650ca12bdbe8ea6942ce1f710e5c5ecf104bbe72",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,586,614]
     },
     {
       "id": "Neve-Pick06",
@@ -2473,7 +3021,9 @@
       "sha256": "034bc8062b31a3dad0dd4e184849459a9583dacb9407a76de926083c347d0151",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [661,350,436,414]
     },
     {
       "id": "Milu-Pick01",
@@ -2482,7 +3032,9 @@
       "sha256": "347cb8ef0b4cdef0cf14cfcbfe82efbce157581c8609685e47f82c5ed72a7ee6",
       "width": 1440,
       "height": 2560,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Neve-Pick07",
@@ -2491,7 +3043,9 @@
       "sha256": "7a56fe477c8e4f2505a3da879c9ac83ab10646406e38daec8f8c6467ed859a4a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [425,329,564,464]
     },
     {
       "id": "Amara-Pick01",
@@ -2500,7 +3054,9 @@
       "sha256": "0610c2b773c75d84628c5f295ea196c416be43c39517439562093392ee9bc5a9",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [318,471,639,671]
     },
     {
       "id": "Milu-Pick02",
@@ -2509,7 +3065,9 @@
       "sha256": "3401ff78674d25cba7b9db2c1e45b8bcbdd05f9a1af6f6fd26d5e54ef6f78374",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Freya-Pick01",
@@ -2518,7 +3076,9 @@
       "sha256": "1283d3043db9c66d559e5ad2fa478563ed2c1f225bacfde0454ab01071815b08",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [393,571,629,271]
     },
     {
       "id": "Eve-Pick01",
@@ -2527,7 +3087,9 @@
       "sha256": "33f27b4bbade2a94841775c60f5e3354bcabfbc6342348dc275a149ba32249bf",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,564,500]
     },
     {
       "id": "Neve-Pick08",
@@ -2536,7 +3098,9 @@
       "sha256": "c958e0038c61868656df9ef8801b32d433b684e9ce53166884993be6622146d6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,421,436,650]
     },
     {
       "id": "Luz-Pick01",
@@ -2545,7 +3109,9 @@
       "sha256": "f51ca14cce0b01f3d0dac6753be1f2c0bba0ff7d4850216bb249dc1ca2f81d63",
       "width": 1632,
       "height": 2432,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [660,364,425,586]
     },
     {
       "id": "Lyra-Pick01",
@@ -2554,7 +3120,9 @@
       "sha256": "fdf618123065ab59fee4a27c1d677b8552754601861a77f4a26da70731a60da4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [446,343,479,571]
     },
     {
       "id": "Luz-Pick02",
@@ -2563,7 +3131,9 @@
       "sha256": "900a860228223e721b6aacb4b3c5211e46f4813cef8ed4c37980cf87aa7316ff",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [661,364,425,586]
     },
     {
       "id": "Calia-Pick03",
@@ -2572,7 +3142,9 @@
       "sha256": "228fcb68d92d0d913be92d620550b57a8ffb59b9e6bdc211b2c68136a8fe2613",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [0,0,586,614]
     },
     {
       "id": "Freya-Pick02",
@@ -2581,7 +3153,9 @@
       "sha256": "997c49b23aff50ed441230c7ab365113cc9f2650b2bd10c7336f8def0070937a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [511,343,543,629]
     },
     {
       "id": "Eve-Pick02",
@@ -2590,7 +3164,9 @@
       "sha256": "4e083392adedf5937dddda9c7dc5f01f7578ea4671fa3f83fee4b20082fec9e4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [543,343,436,564]
     },
     {
       "id": "Milu-Pick03",
@@ -2599,7 +3175,9 @@
       "sha256": "34863873de18872eab0140465b351ebf73faf78046e56306295d5844b8d57488",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Mio-Pick01",
@@ -2608,7 +3186,9 @@
       "sha256": "74fa76dd57d5f94b7071078d2c4acce89f880d894a774e58cf19ddb95ea33550",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [393,393,661,457]
     },
     {
       "id": "Ruby-Pick01",
@@ -2617,7 +3197,9 @@
       "sha256": "97d091c35659ab1ff4948fc5a5d4874c70bb77afef3923a1eea51e2f8a37fa44",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,339,636]
     },
     {
       "id": "Neve-Pick10",
@@ -2626,7 +3208,9 @@
       "sha256": "48e3c230f48e79ceb5cf7fbab90ed03d836d0c643c8d569810e508beb51c0ca2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [211,443,532,614]
     },
     {
       "id": "Neve-Pick11",
@@ -2635,7 +3219,9 @@
       "sha256": "3b992870968470dfb955ed17051d91061418dae4518f16e023b640f7aac5663d",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [425,329,564,464]
     },
     {
       "id": "Dahlia-Pick01",
@@ -2644,7 +3230,9 @@
       "sha256": "a4eccfa1285fc0cb6a9a1c555f7019935162c511c8816b0387f54b52a2fc37de",
       "width": 1248,
       "height": 1872,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [382,336,543,614]
     },
     {
       "id": "Selene-Pick01",
@@ -2653,7 +3241,9 @@
       "sha256": "38c8896d7d9bf91821eb116d96b180465144674d885a088476da834f06b20f8e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [639,421,586,650]
     },
     {
       "id": "Milu-Pick04",
@@ -2662,7 +3252,9 @@
       "sha256": "81eaa4bb848aea811adecdf35c394346a4e4fa980e5aacb27099f39791e7855b",
       "width": 1152,
       "height": 2048,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Neve-Pick12",
@@ -2671,7 +3263,9 @@
       "sha256": "d8a0768eb8e311bc50e35b5410c64f0a4b868edd41956cd16878f56ff2fddd80",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [0,0,414,457]
     },
     {
       "id": "Amara-Pick02",
@@ -2680,7 +3274,9 @@
       "sha256": "8efe96ea494115b3b8930d0384e7a084feb7fadb7cd92cf764071505ff826410",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [414,329,554,621]
     },
     {
       "id": "Amara-Pick03",
@@ -2689,7 +3285,9 @@
       "sha256": "15ce1c2d7a5cde4acb86e89adfd634cf98989604b688d7dddcab38af81c2dacb",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,500,650]
     },
     {
       "id": "Amara-Pick04",
@@ -2698,7 +3296,9 @@
       "sha256": "404fb15de76db5ca2ad3c14b8292d4e442a3fe9ec8864deb2c3b055cfad63712",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [543,371,318,414]
     },
     {
       "id": "Aurelia-Pick01",
@@ -2707,7 +3307,9 @@
       "sha256": "60b13f0ec427339ee3bdd221a30572417c5db655e1fd5fce502b93cd2e52c5ad",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [618,343,500,643]
     },
     {
       "id": "Calia-Pick04",
@@ -2716,7 +3318,9 @@
       "sha256": "c089dc81fe2fded7dfbcb38d544fb7d706af4b435a8e23795f4c7f021fcdb77d",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [521,421,489,650]
     },
     {
       "id": "Calia-Pick05",
@@ -2725,7 +3329,9 @@
       "sha256": "255a285e002d62db76b6ef93d3d19298f7cb56b69ac72c033ac3f8b9cb6e5bc0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [339,593,532,757]
     },
     {
       "id": "Calia-Pick06",
@@ -2734,7 +3340,9 @@
       "sha256": "eed9092c3f7ac5c6fb612868e795c2097c0be8272d69dc0415f83f2ca699e5b2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [436,400,479,614]
     },
     {
       "id": "Dahlia-Pick02",
@@ -2743,7 +3351,9 @@
       "sha256": "12ef07316e375bca8a34d5da030346b344623525b1503222a629b1fbf5eeca51",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [586,307,532,479]
     },
     {
       "id": "Dahlia-Pick04",
@@ -2752,7 +3362,9 @@
       "sha256": "98a1a1ea579598b4d11124b7f112d2963e90af5705c92b21e1f09bf84bbe15f8",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [425,343,746,450]
     },
     {
       "id": "Eve-Pick04",
@@ -2761,7 +3373,9 @@
       "sha256": "0453e61d1c0b5323c4c334f73300ef4f7dc1a754b7333ed0b3ebd6a1123eea27",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [436,271,457,443]
     },
     {
       "id": "Freya-Pick03",
@@ -2770,7 +3384,9 @@
       "sha256": "9b71fa6938bfa85e8325c04092ff79a4fc49ee98d75e2784882c44386320aed1",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,393,464]
     },
     {
       "id": "Freya-Pick04",
@@ -2779,7 +3395,9 @@
       "sha256": "011c5d06c65e8071938517d46b1f7f68c01df001a5792b69eb3a4e79f994a135",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [382,443,682,543]
     },
     {
       "id": "Freya-Pick05",
@@ -2788,7 +3406,9 @@
       "sha256": "dfd98b058e416ed50b8d1b95fbbfafc44e9b59916b19dfb82e15d680d480e4cb",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [361,364,532,486]
     },
     {
       "id": "Iris-Pick01",
@@ -2797,7 +3417,9 @@
       "sha256": "b683c57e005f796b5a33e6d27a1655cf1ffcd45c37d52f1193be4bbb5f0dd9a6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,382,457]
     },
     {
       "id": "Luz-Pick03",
@@ -2806,7 +3428,9 @@
       "sha256": "2766a9284bfaa703002c54b54139a0b614b7f5573e93b8f8154af721dc3c6eb6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [404,407,714,521]
     },
     {
       "id": "Luz-Pick04",
@@ -2815,7 +3439,9 @@
       "sha256": "da42db96f3cc4d4f9e33f684751c10308013993b646c3c75046711afa9ba541b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [382,371,586,536]
     },
     {
       "id": "Luz-Pick05",
@@ -2824,7 +3450,9 @@
       "sha256": "7659878b41c6299df80b6e627a58eef200009e4d9176f304c3a44a2a52966001",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [532,279,393,471]
     },
     {
       "id": "Luz-Pick06",
@@ -2833,7 +3461,9 @@
       "sha256": "9646db69036e4a67b93d95632e36765e4fb22839c008504e8e3fd2aa4183ee35",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [436,343,532,571]
     },
     {
       "id": "Lyra-Pick02",
@@ -2842,7 +3472,9 @@
       "sha256": "d9565bf4fd6f26b52ed3b59c63c0e88c7dd3f35d5046ef32a94e5b0ce505721f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [425,357,532,586]
     },
     {
       "id": "Lyra-Pick03",
@@ -2851,7 +3483,9 @@
       "sha256": "ba8236bdc3a12c4d098f123ea4a3db62e867f9ad55deff99bccb5b0f37254bdf",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,586,457]
     },
     {
       "id": "Lyra-Pick04",
@@ -2860,7 +3494,9 @@
       "sha256": "cf4c4ea2aabce77ff69cb3a6b0f440295b5b41e6825f70e6d4ca805ee84dce4e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [0,0,339,421]
     },
     {
       "id": "Marina-Pick01",
@@ -2869,7 +3505,9 @@
       "sha256": "c993c0f0c353711e6c85215a7b2b396340f0fc91fb8d967ff99ad45a8b25e490",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [275,486,661,621]
     },
     {
       "id": "Milu-Pick05",
@@ -2878,7 +3516,9 @@
       "sha256": "ba45d14da2d789fd46967d47bab08f628a9883f2bc8044ae4c3af5043248e191",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Milu-Pick06",
@@ -2887,7 +3527,9 @@
       "sha256": "a88f973aa1605540f246bd95de7c3d5fbf9622b42c228126ac66b497c8e56f3e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Mio-Pick02",
@@ -2896,7 +3538,9 @@
       "sha256": "cd4308b6a1e3bd105d7c77a57f7b11137886776f01edac2354314e4d02f8a026",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [468,379,489,579]
     },
     {
       "id": "Mio-Pick03",
@@ -2905,7 +3549,9 @@
       "sha256": "b4b145e39d18c4816064a40f0906638f0e0a1b28023c7577da49a4c6cf9c777b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,307,543,636]
     },
     {
       "id": "Mio-Pick04",
@@ -2914,7 +3560,9 @@
       "sha256": "08952b72e562fce39d9d250b4710102065ce6ee0c57105695795fe4d53ce3f53",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [618,514,479,721]
     },
     {
       "id": "Neve-Pick13",
@@ -2923,7 +3571,9 @@
       "sha256": "9146e3239e9172ff34652e52532efad78608e1fecb0bce78f453a6db319f683c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [382,343,446,564]
     },
     {
       "id": "Neve-Pick14",
@@ -2932,7 +3582,9 @@
       "sha256": "37da78c2356f67f05f46be2c1ed30cf055c90f7f706d54fa10c05890fa3333a3",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [650,514,339,471]
     },
     {
       "id": "Neve-Pick15",
@@ -2941,7 +3593,9 @@
       "sha256": "5407b11587912a8073b26b1e94abffb8bfdbb4efd0d57d34f6c34b1cd136e8f0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [307,471,532,736]
     },
     {
       "id": "Neve-Pick16",
@@ -2950,7 +3604,9 @@
       "sha256": "f0d2e1ccc2cd664917f9c74a273042989b68d817f96a972ca2c8b1d042ab5e48",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [264,486,564,657]
     },
     {
       "id": "Neve-Pick17",
@@ -2959,7 +3615,9 @@
       "sha256": "29b5ed6edb5cab1999891792587ebc8d4870a8eb1590994e25d1937718878b59",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [618,414,489,593]
     },
     {
       "id": "Neve-Pick18",
@@ -2968,7 +3626,9 @@
       "sha256": "23692e2b788ea400b14e0de5b1c317ce27cb3647560328c60dbc419dbabfb52f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [264,379,629,550]
     },
     {
       "id": "Neve-Pick19",
@@ -2977,7 +3637,9 @@
       "sha256": "5331bf3b9bfad68cab0cf2bfd3dee357a803c167eccd78c9fd83c04b8eac29f0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [275,314,468,479]
     },
     {
       "id": "Neve-Pick20",
@@ -2986,7 +3648,9 @@
       "sha256": "547be7886ea4effa468155d88e84388a0723e072deb33350de7f82f6a954687c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [500,429,736,614]
     },
     {
       "id": "Neve-Pick21",
@@ -2995,7 +3659,9 @@
       "sha256": "0ae288b018d7185d614c2961fdd731aa47549d7d6b39beef1d6964215426ec27",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [511,379,500,521]
     },
     {
       "id": "Ruby-Pick02",
@@ -3004,7 +3670,9 @@
       "sha256": "c4ad4461c33c9a83b2004cd5e1ca59c5e7d440ab4c67293c4ea0cafb927eff16",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [329,350,629,479]
     },
     {
       "id": "Nira-Pick01",
@@ -3013,7 +3681,9 @@
       "sha256": "cee4b21e2699ee819d6a66e1d2dfdbce8f47ab94f0b8c18f1028934d2fc39a0e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [339,350,661,343]
     },
     {
       "id": "Ondine-Pick01",
@@ -3022,7 +3692,9 @@
       "sha256": "4e0aa8dc255333b4fbda46d8797be7c5a9fb18799ca1d8e0c32e57e57bcb2338",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [457,379,596,543]
     },
     {
       "id": "Ondine-Pick02",
@@ -3031,7 +3703,9 @@
       "sha256": "efe74872825b5324ea9130a4bdddb47b60e87f6aee5120d2442489821eeb29f9",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [607,336,414,471]
     },
     {
       "id": "Ren-Pick01",
@@ -3040,7 +3714,9 @@
       "sha256": "b4be54916e78c34596bc4967c035bf02c4011754cb24787271f6a08f07d0939b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [339,393,436,550]
     },
     {
       "id": "Ren-Pick02",
@@ -3049,7 +3725,9 @@
       "sha256": "b512bee7741adca7d901b6c05dde16c6944ba8713d851594fcb2dddd85820a65",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,329,464]
     },
     {
       "id": "Ren-Pick03",
@@ -3058,7 +3736,9 @@
       "sha256": "b55e5663f6d7141281a3994b7854efa1e923dfd8575a438493a18e410b5ac5d8",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [564,464,350,614]
     },
     {
       "id": "Ren-Pick04",
@@ -3067,7 +3747,9 @@
       "sha256": "8dcc6eff7d164315396f7f61499d244c5a27a79abf2484c5b0b5f4dd08a486c0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [650,414,382,579]
     },
     {
       "id": "Rosa-Pick01",
@@ -3076,7 +3758,9 @@
       "sha256": "0ba76566686cd67425a0b8b9ff5572c4edbb88af44069df5268a6e8c7dfaf4cb",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [457,286,554,479]
     },
     {
       "id": "Ruby-Pick03",
@@ -3085,7 +3769,9 @@
       "sha256": "47c212d53048b1a6e4f777331884d5db468ea061666ac1e1916e3c38fa13298b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [768,550,318,586]
     },
     {
       "id": "Ruby-Pick05",
@@ -3094,7 +3780,9 @@
       "sha256": "40e9ee1b3b7e709264ad717763540d84e3522ca2dd727a64b4654ed4855233df",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [543,293,436,429]
     },
     {
       "id": "Ruby-Pick06",
@@ -3103,7 +3791,9 @@
       "sha256": "cd7db86df45c74c65b63d59bd82e2fa570fe46ea1582a45e2bcf9b4cfa5bf477",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [446,279,554,471]
     },
     {
       "id": "Shanti-Pick01",
@@ -3112,7 +3802,9 @@
       "sha256": "220a0b5a77010c86ba19df55306e6dfed64560639b1f77c72f36a3edaaf207e9",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [500,450,725,607]
     },
     {
       "id": "Vesper-Pick01",
@@ -3121,7 +3813,9 @@
       "sha256": "7424201e2448c6c11f69b5de3c31ab2098eea31cb17d0624db5b76f66203037b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,575,564]
     },
     {
       "id": "Vesper-Pick02",
@@ -3130,7 +3824,9 @@
       "sha256": "be7ea7aacd08e5e517ae9619c658c9b8c61a9e9db29a4f6cc05777b1d6b7afec",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [264,414,479,707]
     },
     {
       "id": "Viola-Pick01",
@@ -3139,7 +3835,9 @@
       "sha256": "48904144b1d657b2a5c5e9e647f994cbafff022b672a093c63e09829edc463af",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [329,457,618,600]
     },
     {
       "id": "Yasmin-Pick01",
@@ -3148,7 +3846,9 @@
       "sha256": "2ce5a31f76def1cbfb78265e8898d46ee7a6dbc08c98a01038fc9fb560ceb1bd",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [339,393,286,664]
     },
     {
       "id": "Yunlan-Pick01",
@@ -3157,7 +3857,9 @@
       "sha256": "1bda53f70ce361ffa376b5cedd17056835f96dd70497b8577f17add12bf8f6f2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [286,421,629,664]
     },
     {
       "id": "Zora-Pick01",
@@ -3166,7 +3868,9 @@
       "sha256": "f1b7c53dc08b87d66f42fe434c5e72a7056259f2ea6dec004bbbc6e933e2c604",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [0,0,500,479]
     },
     {
       "id": "Zora-Pick02",
@@ -3175,7 +3879,9 @@
       "sha256": "96098988699e6eaf52c453db9e1595c8e7f5c1fe497f4500ed83e2562a95ff63",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [436,407,704,536]
     },
     {
       "id": "Zora-Pick03",
@@ -3184,7 +3890,9 @@
       "sha256": "94f44babcc82135f7453870f42ff2e0fc150afa1e779e488b43f4e25a135ce9a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [264,329,629,500]
     },
     {
       "id": "Zora-Pick04",
@@ -3193,7 +3901,9 @@
       "sha256": "f28c2db005c8ea9882e79eb0ddf7a6ad0505d6762f3f984c2e1abe3354865e2c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [543,364,446,543]
     },
     {
       "id": "Zora-Pick05",
@@ -3202,7 +3912,9 @@
       "sha256": "9bc28ae1a16a12ca36a62685235565d67af2e731ef7a377ddbca721f9aca9d2b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [339,350,586,500]
     },
     {
       "id": "Eve-Pick05",
@@ -3211,7 +3923,9 @@
       "sha256": "ef033b3f7e3040fb9514ef9581e9d2383fac6cf0b515e70d49984e0bf99bd3e9",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [318,407,575,564]
     },
     {
       "id": "Ruby-Pick08",
@@ -3220,7 +3934,9 @@
       "sha256": "56fdb2a0da3eb6691acec39a0f30fafcce19a061ccdece4c1d082bbaafb6164e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [543,386,457,586]
     },
     {
       "id": "Eve-Pick06",
@@ -3229,7 +3945,9 @@
       "sha256": "0a5e5c37cdb13602d3889e0c23bb82a306e34712b41597470b6627d748633415",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [479,393,436,707]
     },
     {
       "id": "Eve-Pick07",
@@ -3238,7 +3956,9 @@
       "sha256": "01d810be87afd52cb15fabf83976ea666b8fcd9cf6f032945b75b9bcc7f3ee49",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,386,436,707]
     },
     {
       "id": "Viola-Pick02",
@@ -3247,7 +3967,9 @@
       "sha256": "e936c2e32ab5180c29590efde3e0f97b7c30a7f6cff4b291dde6fc8bedc1bae2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [489,393,521,586]
     },
     {
       "id": "Nira-Pick02",
@@ -3256,7 +3978,9 @@
       "sha256": "181e04006ac2b7584a0746f702f5c961f44da642dc43aad9b00c6d1ab28448dc",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [382,321,596,550]
     },
     {
       "id": "Viola-Pick03",
@@ -3265,7 +3989,9 @@
       "sha256": "77e0e16d96d643fd7ad07c651bc8388899f65706d2926d478f61ba53a19b1fa6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [0,0,393,629]
     },
     {
       "id": "Dahlia-Pick05",
@@ -3274,7 +4000,9 @@
       "sha256": "7cf0c1cf16f46987a482270cdcee1e2d8a2c91ffa46ed7851b22f70e93871afa",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [393,500,629,714]
     },
     {
       "id": "Lyra-Pick05",
@@ -3283,7 +4011,9 @@
       "sha256": "b172159d4200a9999902f7151d7c5055a5b8cc22acbfa4d182c0363515a4e69e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [543,329,468,479]
     },
     {
       "id": "Lyra-Pick06",
@@ -3292,7 +4022,9 @@
       "sha256": "b7e4dcfe714138bc3779aadbeed29cca7b7d93e1e2764683bbb846a5e2dcd912",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [554,279,554,493]
     },
     {
       "id": "Lyra-Pick07",
@@ -3301,7 +4033,9 @@
       "sha256": "5e262b44e0f31a7434da16bc9b8eae5826c4209e8be0e436402f098fc625ef26",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [575,421,500,743]
     },
     {
       "id": "Milu-Pick07",
@@ -3310,7 +4044,9 @@
       "sha256": "99b3cac0cc31d416987e29be34bad79f6431d2807a625b83f02c9cfbcf4aa177",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Aurelia-Pick02",
@@ -3319,7 +4055,9 @@
       "sha256": "48a381bf2969a5fcfeeb02d1fc77c0ba742b0682cb1364e6665b70532dda23f4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [489,379,746,514]
     },
     {
       "id": "Calia-Pick07",
@@ -3328,7 +4066,9 @@
       "sha256": "70a221b55e79235b00bb0ef6de04433de064c277f3175af5ae5b305586006ba5",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [511,343,264,529]
     },
     {
       "id": "Calia-Pick08",
@@ -3337,7 +4077,9 @@
       "sha256": "2b98cb5b9fc5520dea70a13377bd3cdfe7ea80d1f28d916d25446a3eff58ca7e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [532,407,425,657]
     },
     {
       "id": "Calia-Pick09",
@@ -3346,7 +4088,9 @@
       "sha256": "707ca39e3e24e33aaf322e3a3e11f8f117a28a5e28b7b21c6ac21bdf28a470c7",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [575,379,511,593]
     },
     {
       "id": "Dahlia-Pick06",
@@ -3355,7 +4099,9 @@
       "sha256": "e10bab79d8a5842bc78773a842754cc0281b54c60bf27c253e7f353f2298238c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [264,393,500,671]
     },
     {
       "id": "Iris-Pick02",
@@ -3364,7 +4110,9 @@
       "sha256": "85263efd4b21113ea553f5293e2b49aed2fc87c55b9cf783d9012ffae4ffd58a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [500,279,650,414]
     },
     {
       "id": "Iris-Pick03",
@@ -3373,7 +4121,9 @@
       "sha256": "7ccf9f0ce9fd4d8d10754454f9a738d77f31fc74d0c5a60bf769608390c6c861",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [596,321,457,464]
     },
     {
       "id": "Lyra-Pick08",
@@ -3382,7 +4132,9 @@
       "sha256": "f42f9790638f744fd9ed906cdefdd26680eb1c38dc73e53a8c90eebf0062ed7e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [286,307,371,479]
     },
     {
       "id": "Milu-Pick08",
@@ -3391,7 +4143,9 @@
       "sha256": "0a134779a26ccef2c0c9999985f65c01f5020025d8b77f1c2f978f9f9b7c71f4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Neve-Pick22",
@@ -3400,7 +4154,9 @@
       "sha256": "3ddb37e73ee7fd3ba870c15129ba71afb21d1376eacaf02c5a7d0a77b1512b5e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [661,429,371,550]
     },
     {
       "id": "Neve-Pick23",
@@ -3409,7 +4165,9 @@
       "sha256": "f753f5c9a4a7aa0bd5011ccb3600ed1f876e588e9aeb4ebe04d7e85856ed9f33",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [446,300,489,486]
     },
     {
       "id": "Neve-Pick24",
@@ -3418,7 +4176,9 @@
       "sha256": "a42d325cd01443dfc87c4b2ba838dcbc0f890cb17968aebdb3ab2ad976a849e6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [714,536,361,800]
     },
     {
       "id": "Nira-Pick03",
@@ -3427,7 +4187,9 @@
       "sha256": "0d64338412a8ad7eaee2342cc0c2eaa60ebaa3630a5694e71e5eeaf5deaf6339",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [511,236,618,407]
     },
     {
       "id": "Ren-Pick05",
@@ -3436,7 +4198,9 @@
       "sha256": "aa17eaabaae15b276e308fa255611d4b203024d87c212e6a85bae187d716e6c0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,429,318,657]
     },
     {
       "id": "Rosa-Pick02",
@@ -3445,7 +4209,9 @@
       "sha256": "75925fba4a9aa653dfd5d1a9a4f3e4f9f0400fd48658963373d2d1691dada678",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [554,350,382,543]
     },
     {
       "id": "Rosa-Pick03",
@@ -3454,7 +4220,9 @@
       "sha256": "6e7c9630e984416866d69d19011d09fcf2216585d799febb2f699eec2096149f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [575,243,543,393]
     },
     {
       "id": "Ruby-Pick09",
@@ -3463,7 +4231,9 @@
       "sha256": "b3440b04fd4d23d093e23a7920e86dde556b6376c119848f4c53acc76d98ba74",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [307,379,586,600]
     },
     {
       "id": "Ruby-Pick10",
@@ -3472,7 +4242,9 @@
       "sha256": "270b700a1241b4c976bda64ca29389c4e25c5022a2018b7668dd9b161b462cb3",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [661,364,532,500]
     },
     {
       "id": "Shanti-Pick02",
@@ -3481,7 +4253,9 @@
       "sha256": "6f6415dc8ab4e743b40e6332858fca28e9c1814b570eb01aa5feeebbc2c754d6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [607,457,329,493]
     },
     {
       "id": "Vesper-Pick03",
@@ -3490,7 +4264,9 @@
       "sha256": "dba796a34720155d112522b98fd2f3c8ad3bd9d45648f0eeb89221e3ef1d5388",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [414,429,586,679]
     },
     {
       "id": "Yunlan-Pick02",
@@ -3499,7 +4275,9 @@
       "sha256": "9bafa01a7de2eb17101b2473f5178ac8ec1674a987ebee4a822ab8f54d970949",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [479,429,489,607]
     },
     {
       "id": "Amara-Pick05",
@@ -3508,7 +4286,9 @@
       "sha256": "5d6f4eabba16fa4f9365b36ed26ae8c9cc3b8f9f7b1c9848d324525128083b3b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [457,357,479,543]
     },
     {
       "id": "Ember-Pick01",
@@ -3517,7 +4297,9 @@
       "sha256": "5a9700d68a1d865b83db84e3f22f795cce2d53c394394fbda286a293c4841cdf",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [457,386,736,514]
     },
     {
       "id": "Freya-Pick06",
@@ -3526,7 +4308,9 @@
       "sha256": "c5a2d6d069b4fd3433abe3715760b11d766db0f8b9eb63966cab920a6d6da6f8",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [618,350,479,579]
     },
     {
       "id": "Mio-Pick05",
@@ -3535,7 +4319,9 @@
       "sha256": "5fc7263735f91ca6be5cc34dd8fb31ae5273c52410578fe2964bbd6f3ed94c0c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [393,386,329,614]
     },
     {
       "id": "Ren-Pick06",
@@ -3544,7 +4330,9 @@
       "sha256": "d1f2041999b4975425b25ac3469fe0d76f24981cb2be34b029f100b763072cd0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,521,614]
     },
     {
       "id": "Ruby-Pick11",
@@ -3553,7 +4341,9 @@
       "sha256": "82a07d8e9327b3b77d2ce94ea693cf9308311f1a4f718f3acc082ab6cc391df2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [500,321,586,464]
     },
     {
       "id": "Ruby-Pick12",
@@ -3562,7 +4352,9 @@
       "sha256": "dd59637bf3993b6508850e1a027fadeeaa29b16a9ec0f42972e1fdef2c0e0e48",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [564,371,425,514]
     },
     {
       "id": "Selene-Pick02",
@@ -3571,7 +4363,9 @@
       "sha256": "680c40567d29137e1698da7523998a03b4b59a4b545aa8f99b33eff088262ef5",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [393,300,414,557]
     },
     {
       "id": "Selene-Pick03",
@@ -3580,7 +4374,9 @@
       "sha256": "7152c2e14a716c256231d0d9a86629290d8282db0f73c77d28871072a33f89e3",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [425,629,436,279]
     },
     {
       "id": "Shanti-Pick03",
@@ -3589,7 +4385,9 @@
       "sha256": "caf6e0dd0eda70f6a2dbbd98ed0e0526329706820bbce7fcc8a8789e3fd125b0",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [489,271,489,443]
     },
     {
       "id": "Shanti-Pick04",
@@ -3598,7 +4396,9 @@
       "sha256": "60af4d878bc5f9aaa112fb057d098751a9082112bf094bb92533e0a55cd986e7",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [436,279,404,486]
     },
     {
       "id": "Viola-Pick04",
@@ -3607,7 +4407,9 @@
       "sha256": "15b208ecdc5114ba62bbad0eff9d17256ea96f682822eab969eb3e208b633330",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [457,279,489,429]
     },
     {
       "id": "Yasmin-Pick02",
@@ -3616,7 +4418,9 @@
       "sha256": "5e12ec2506e1cdcce211f7c490459e044cf5defc938298a91b649ce22a4e9a1e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [404,293,457,486]
     },
     {
       "id": "Yasmin-Pick03",
@@ -3625,7 +4429,9 @@
       "sha256": "17be01e598589c923bc847140ad5a004b13cbed9f2e77b1a3f905a9884cd4af7",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [0,0,575,600]
     },
     {
       "id": "Yunlan-Pick03",
@@ -3634,7 +4440,9 @@
       "sha256": "4eb0b071563f67afbcaee80f3f1a1196998582cbd40cf98ab0e1515edb04f077",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,543,514]
     },
     {
       "id": "Zora-Pick06",
@@ -3643,7 +4451,9 @@
       "sha256": "c8fcc90d47a4e7213aa5bad3ce4502171a48a48b8620165082abc25e76995f69",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [575,229,436,421]
     },
     {
       "id": "Amara-Pick06",
@@ -3652,7 +4462,9 @@
       "sha256": "5aa9f8616e9aadb610b928894ecc5f58d55fe7909a8ff05caad989ad886999c8",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [468,300,521,479]
     },
     {
       "id": "Calia-Pick10",
@@ -3661,7 +4473,9 @@
       "sha256": "348696e5cbc44debc2b6e59f04e136be323a25f86f20940bf1607e4b9d5b5307",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [521,307,446,471]
     },
     {
       "id": "Calia-Pick11",
@@ -3670,7 +4484,9 @@
       "sha256": "7b43d395f2042793aa412659e91441fca286f5c9cc591d22fe8b32952a17adb2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [468,314,714,436]
     },
     {
       "id": "Selene-Pick04",
@@ -3679,7 +4495,9 @@
       "sha256": "29dae755b21f4558b98a08810c81fafdade15005141c8270871351140ad63cd6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [0,0,521,743]
     },
     {
       "id": "Calia-Pick12",
@@ -3688,7 +4506,9 @@
       "sha256": "6e30759e3f354928517b9518352439c6f63a28219e5527d569fed5e829810258",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [361,321,329,593]
     },
     {
       "id": "Calia-Pick14",
@@ -3697,7 +4517,9 @@
       "sha256": "985a4cd479f35c2bdb7d5ea6c7ba1f47389d2a14f4bb43fda295183ddad440d3",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,479,593]
     },
     {
       "id": "Calia-Pick15",
@@ -3706,7 +4528,9 @@
       "sha256": "c411564fdff2ee7d6a1407df4204f6d987087436641773128b68cf720235cbd2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [500,343,500,550]
     },
     {
       "id": "Calia-Pick16",
@@ -3715,7 +4539,9 @@
       "sha256": "d4a6727e6158e9678d1cb3ddafb800f1d2aa4b45ee8d4c9d2460dc34d47aa074",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [596,357,521,529]
     },
     {
       "id": "Dahlia-Pick07",
@@ -3724,7 +4550,9 @@
       "sha256": "f383219b6485f806c8763cca1435b665490d4342915e079d1d963eb74636c5b2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [350,421,564,679]
     },
     {
       "id": "Dahlia-Pick08",
@@ -3733,7 +4561,9 @@
       "sha256": "7531671ed6777bd3de1202055e6189da1ee0308ed50d1e8e8ff8f2a04104fcc2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [404,393,693,507]
     },
     {
       "id": "Dahlia-Pick09",
@@ -3742,7 +4572,9 @@
       "sha256": "75ac48db8d99025c8b9209707c7a9936c1a0d1a22dd97a8b322cecab02f76b88",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [575,329,468,543]
     },
     {
       "id": "Dahlia-Pick10",
@@ -3751,7 +4583,9 @@
       "sha256": "5595a600c3734e1d27d176dd10adfc5c8aec12f7abb8e423ebbf9cd361c1405a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,446,571]
     },
     {
       "id": "Dahlia-Pick11",
@@ -3760,7 +4594,9 @@
       "sha256": "1b920fa633194bff3f0fef83a60c15cd763dfee2b56ce9bb1a06e9ea43d9893d",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [286,414,329,607]
     },
     {
       "id": "Dahlia-Pick12",
@@ -3769,7 +4605,9 @@
       "sha256": "ed73d7751e1693d1c0e72c7e3b73339f5873e00903fcbdac1b3333cfe1cf8e5c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,329,529]
     },
     {
       "id": "Eve-Pick08",
@@ -3778,7 +4616,9 @@
       "sha256": "8b7e25a4225b0de6b6b88d12728872494b6806b3812247440c75ee1d5417456e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [489,321,554,443]
     },
     {
       "id": "Freya-Pick07",
@@ -3787,7 +4627,9 @@
       "sha256": "7b3b36f5b2a4a8e4bf462d9731bb035cc8d8cd00e4db1333d3c574bdd00f2187",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [0,0,511,507]
     },
     {
       "id": "Luz-Pick07",
@@ -3796,7 +4638,9 @@
       "sha256": "154b1887d2d40df673a0d9e6cb6a739c1e4364dcc2c4dffec36ffabdee5a1b07",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [586,379,232,336]
     },
     {
       "id": "Lyra-Pick09",
@@ -3805,7 +4649,9 @@
       "sha256": "cef9fb81b4cef234e36354fae51e53c4e61c159d98337b470a325ce412d74de4",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [607,500,511,714]
     },
     {
       "id": "Lyra-Pick10",
@@ -3814,7 +4660,9 @@
       "sha256": "4c42816df728c3c9a8677e698afa91968be0a0ff505def560b923ed93154cf18",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [532,393,414,557]
     },
     {
       "id": "Lyra-Pick11",
@@ -3823,7 +4671,9 @@
       "sha256": "0dd71146cabdfd0078bd7188fcee7a4879fcf7d582453e5611343c0b2b7597cd",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [425,271,554,464]
     },
     {
       "id": "Lyra-Pick12",
@@ -3832,7 +4682,9 @@
       "sha256": "8b8e88c83c874a7a67f1a650f4b3f8aac2bff82340e94e4676ccfe0b3743cca1",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [350,364,500,593]
     },
     {
       "id": "Lyra-Pick13",
@@ -3841,7 +4693,9 @@
       "sha256": "033a732f47f861c398bc916357677264a7f820fe055f2aba837f9f359ccf2a56",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [371,371,543,607]
     },
     {
       "id": "Neve-Pick25",
@@ -3850,7 +4704,9 @@
       "sha256": "45a93e33e14ec4623aec225b953d696555c6742fefe8829100c312559f14b04a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [275,450,457,657]
     },
     {
       "id": "Neve-Pick26",
@@ -3859,7 +4715,9 @@
       "sha256": "b4f943c5b8187037319b3d947c30fdfac3ff842839f633b5e80cfe2bcbeb840e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [564,300,446,464]
     },
     {
       "id": "Ondine-Pick03",
@@ -3868,7 +4726,9 @@
       "sha256": "7d976210ef830fa467136d561745e19b100b1485178e57e71b517c58cbfe1e2e",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [693,400,436,671]
     },
     {
       "id": "Ondine-Pick04",
@@ -3877,7 +4737,9 @@
       "sha256": "3add448eead2c075db706852d95b167c6283d0bbed713bae33f148eb65108bb2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [596,386,318,629]
     },
     {
       "id": "Ren-Pick07",
@@ -3886,7 +4748,9 @@
       "sha256": "a1c007bbcf34dfde09a40abdeeac8d50c75b131ac15fdc31a612d635ec04edd6",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [436,321,500,479]
     },
     {
       "id": "Rosa-Pick04",
@@ -3895,7 +4759,9 @@
       "sha256": "abc89e6d6ecb92d0df469dcc8db1000ca8d522b9c26f12dac8e5712613bf6c80",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,532,600]
     },
     {
       "id": "Ruby-Pick13",
@@ -3904,7 +4770,9 @@
       "sha256": "41c427210ba893177fe600dfaba7718d300c60011c2c2e7dd6d1bafaffabe422",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [0,0,479,621]
     },
     {
       "id": "Ruby-Pick14",
@@ -3913,7 +4781,9 @@
       "sha256": "725c75d486d713ddbcea198394bffc293c0a58ad9a24656c1888fbdf36fd1ae2",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [596,314,650,564]
     },
     {
       "id": "Selene-Pick05",
@@ -3922,7 +4792,9 @@
       "sha256": "7b24738e4ee2357d8d619afa13eaae12843f1df3f03a9cd2cbd6e242b9d6c94f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [532,357,339,536]
     },
     {
       "id": "Vesper-Pick04",
@@ -3931,7 +4803,9 @@
       "sha256": "03f1d53f486b2fb655a7ff9fa14ae2213d4d952661d274d9b1720afe04795234",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [468,407,468,621]
     },
     {
       "id": "Yunlan-Pick04",
@@ -3940,7 +4814,9 @@
       "sha256": "a0d2345d98211ad89446a7265a3948ecc95061b933f7d0ae009df90c3dcd4374",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [586,321,479,471]
     },
     {
       "id": "Zora-Pick07",
@@ -3949,7 +4825,9 @@
       "sha256": "62dee4b8d5f6f292b822356f7e573b56a51130ab00ab3b55b7a94d35af9981ac",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [393,336,457,671]
     },
     {
       "id": "Freya-Pick08",
@@ -3958,7 +4836,9 @@
       "sha256": "c835ba4ec1543b00e1edad12667a6f3584a1f847ad2bb2760b6d3c00df37577b",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [371,371,500,586]
     },
     {
       "id": "Iris-Pick04",
@@ -3967,7 +4847,9 @@
       "sha256": "fd946a80b46bd729756bac86e38739e1bfbd69f6da22d3df274ade8b811cc144",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 1,
+      "focus": [532,286,586,436]
     },
     {
       "id": "Lila-Pick01",
@@ -3976,7 +4858,9 @@
       "sha256": "929ad7c440748fef875b56b7d5fa0bda028eea4eef2d52d10d83f126fb11a083",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [543,393,361,621]
     },
     {
       "id": "Lila-Pick02",
@@ -3985,7 +4869,9 @@
       "sha256": "76e6f41cd2d6c0f41bfa25661294e81ddcaa039f540bc13759c39b2c7eb390f3",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [329,421,489,629]
     },
     {
       "id": "Luz-Pick08",
@@ -3994,7 +4880,9 @@
       "sha256": "0e106465481b03e46dbaf65271c84d530279ea761bb0ef7b571f4e44609fba6a",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [479,307,425,486]
     },
     {
       "id": "Milu-Pick09",
@@ -4003,7 +4891,9 @@
       "sha256": "712ee4d48bf189cbee3e58b30f231b83b3529f231935e1faad11f73257222551",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 0,
+      "focus": [0,0,0,0]
     },
     {
       "id": "Nira-Pick04",
@@ -4012,7 +4902,9 @@
       "sha256": "3fc20c5c051e4ed8a9efbe68bb8f0d8cf2ad2600fc68acbbb76c4d6fff48ea69",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [639,286,414,507]
     },
     {
       "id": "Shanti-Pick05",
@@ -4021,7 +4913,9 @@
       "sha256": "553d30c6e39be996d6b4fa6835844353865b77a6cf785edde897120f9c48052f",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [521,371,618,586]
     },
     {
       "id": "Yasmin-Pick04",
@@ -4030,7 +4924,9 @@
       "sha256": "a3d3831984cc17e91986e37b466a8f005eaaa19ef9755c9298bfc17562b35b93",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [350,300,479,464]
     },
     {
       "id": "Yunlan-Pick05",
@@ -4039,7 +4935,9 @@
       "sha256": "60b1aac3db428f65ca3427c7e5a884b608f881d677cf9c5eb7ecbab440904e6c",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [243,436,543,750]
     },
     {
       "id": "Zora-Pick08",
@@ -4048,7 +4946,141 @@
       "sha256": "55c5a806fa84b434388351891b5ec62c3178f3c8647a600da4f9948953033e95",
       "width": 1664,
       "height": 2496,
-      "hasAlpha": true
+      "hasAlpha": true,
+      "rank": 2,
+      "focus": [0,0,275,436]
+    },
+    {
+      "id": "Freya-01-before",
+      "name": "Freya",
+      "who": 11,
+      "sha256": "ab38cf1cbf2aa63a6a25079e923433bfa4bade76ad91c64311ac5c3b3674b6b9",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [542,273,440,437]
+    },
+    {
+      "id": "Viola-01",
+      "name": "Viola",
+      "who": 13,
+      "sha256": "9333252c5ae848fb27789a8ec2e19e197692b9849bdf1d955d802c98c9436d8e",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [440,369,353,567]
+    },
+    {
+      "id": "Iris-03",
+      "name": "Iris",
+      "who": 15,
+      "sha256": "a6762d3c3d6d1080e3cb30c709d7c41e6bd1e1d9e6a8e57d6efe55f7f7c42e8f",
+      "width": 1728,
+      "height": 2304,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [350,465,610,713]
+    },
+    {
+      "id": "Ren-01-before",
+      "name": "Ren",
+      "who": 17,
+      "sha256": "e8a9b2cf62efbd3c4dcf50e2b3767d8ce973ec7a51f407edafc363d9f014fc90",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [540,315,443,488]
+    },
+    {
+      "id": "Vesper-02",
+      "name": "Vesper",
+      "who": 16,
+      "sha256": "c91006196e964f0b80de493b11e2daeb1856f2ad463b16836776e59ce9f23ce4",
+      "width": 1728,
+      "height": 2304,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [538,388,475,606]
+    },
+    {
+      "id": "Ren-03",
+      "name": "Ren",
+      "who": 17,
+      "sha256": "daa10c25bf4a49a9c335592781d8360d2bd0de77467a4bb1c704b2a2b48b0ea3",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [677,399,333,458]
+    },
+    {
+      "id": "Marina-01",
+      "name": "Marina",
+      "who": 18,
+      "sha256": "959858102e72c9ee6fe7af41f414db29498e4de27ac848864c562c32a8a9b69a",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 5,
+      "focus": [484,256,418,427]
+    },
+    {
+      "id": "Zora-03-before",
+      "name": "Zora",
+      "who": 20,
+      "sha256": "cd9f76519275bd3bd644867d2df4c99bb858b80a533a5851d5adaf4c11f0100c",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [619,279,521,466]
+    },
+    {
+      "id": "Zora-02-before",
+      "name": "Zora",
+      "who": 20,
+      "sha256": "c3bfa9c8da75b73fc8a2c301713f64d4ed20f7dccd77425a044fa210c41d299c",
+      "width": 2304,
+      "height": 1728,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [499,319,500,565]
+    },
+    {
+      "id": "Dahlia-02-before",
+      "name": "Dahlia",
+      "who": 23,
+      "sha256": "53f5968e7eb9334d442b205bf943afeb1ae72d64622c2eca96fa930ca9626fe8",
+      "width": 1728,
+      "height": 2304,
+      "hasAlpha": true,
+      "rank": 3,
+      "focus": [616,364,654,561]
+    },
+    {
+      "id": "Ruby-Pick04",
+      "name": "Ruby",
+      "who": 19,
+      "sha256": "7404318c2f77bcd7c89b60c6252148bc41c5b2ebb7451bcb7e3f027d9dd0b867",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [416,345,754,404]
+    },
+    {
+      "id": "Eve-Pick03",
+      "name": "Eve",
+      "who": 6,
+      "sha256": "f312b0524d262eb4fa69bc0dc053e4c59776595c6f33dae977d25a5977e91126",
+      "width": 1664,
+      "height": 2496,
+      "hasAlpha": true,
+      "rank": 4,
+      "focus": [279,418,710,591]
     }
   ]
 }

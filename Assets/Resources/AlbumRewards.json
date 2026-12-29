@@ -1237,7 +1237,9 @@
       "level": 164,
       "who": 20,
       "id": "Zora-Pick03",
-      "bonus": []
+      "bonus": [
+        "Zora-02-before"
+      ]
     },
     {
       "level": 165,
@@ -1930,7 +1932,9 @@
       "level": 253,
       "who": 13,
       "id": "Viola-Christmas",
-      "bonus": []
+      "bonus": [
+        "Viola-01"
+      ]
     },
     {
       "level": 254,
@@ -2055,7 +2059,8 @@
       "who": 6,
       "id": "Eve-Pick08",
       "bonus": [
-        "Eve-hero"
+        "Eve-hero",
+        "Eve-Pick03"
       ]
     },
     {
@@ -2089,7 +2094,8 @@
       "who": 11,
       "id": "Freya-Pick07",
       "bonus": [
-        "Freya-silk"
+        "Freya-silk",
+        "Freya-01-before"
       ]
     },
     {
@@ -2116,39 +2122,51 @@
       "level": 279,
       "who": 15,
       "id": "Iris-Halloween",
-      "bonus": []
+      "bonus": [
+        "Iris-03"
+      ]
     },
     {
       "level": 280,
       "who": 16,
       "id": "Vesper-Nocturne",
-      "bonus": []
+      "bonus": [
+        "Vesper-02"
+      ]
     },
     {
       "level": 281,
       "who": 17,
       "id": "Ren-01",
-      "bonus": []
+      "bonus": [
+        "Ren-01-before",
+        "Ren-03"
+      ]
     },
     {
       "level": 282,
       "who": 18,
       "id": "Neve-Pick08",
-      "bonus": []
+      "bonus": [
+        "Marina-01"
+      ]
     },
     {
       "level": 283,
       "who": 19,
       "id": "Ruby-Pick10",
       "bonus": [
-        "Ruby-silk"
+        "Ruby-silk",
+        "Ruby-Pick04"
       ]
     },
     {
       "level": 284,
       "who": 20,
       "id": "Zora-Pick08",
-      "bonus": []
+      "bonus": [
+        "Zora-03-before"
+      ]
     },
     {
       "level": 285,
@@ -2170,7 +2188,8 @@
       "who": 23,
       "id": "Dahlia-Pick08",
       "bonus": [
-        "Dahlia-lace"
+        "Dahlia-lace",
+        "Dahlia-02-before"
       ]
     }
   ]
